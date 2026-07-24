@@ -1,0 +1,2967 @@
+{
+  "boardData": {
+    "name": "Edexcel",
+    "subject": "Economics",
+    "papers": [
+      {
+        "key": "Paper 1",
+        "name": "Paper 1",
+        "subtitle": "Markets and Business Behaviour (Themes 1 & 3)",
+        "markers": [
+          {
+            "label": "Section A · 1 mark",
+            "value": 1
+          },
+          {
+            "label": "Section A · 4 marks",
+            "value": 4
+          },
+          {
+            "label": "5 marks",
+            "value": 5
+          },
+          {
+            "label": "8 marks",
+            "value": 8
+          },
+          {
+            "label": "10 marks",
+            "value": 10
+          },
+          {
+            "label": "12 marks",
+            "value": 12
+          },
+          {
+            "label": "15 marks",
+            "value": 15
+          },
+          {
+            "label": "Section C · 25 marks",
+            "value": 25
+          }
+        ]
+      },
+      {
+        "key": "Paper 2",
+        "name": "Paper 2",
+        "subtitle": "The National and Global Economy (Themes 2 & 4)",
+        "markers": [
+          {
+            "label": "Section A · 1 mark",
+            "value": 1
+          },
+          {
+            "label": "Section A · 4 marks",
+            "value": 4
+          },
+          {
+            "label": "5 marks",
+            "value": 5
+          },
+          {
+            "label": "8 marks",
+            "value": 8
+          },
+          {
+            "label": "10 marks",
+            "value": 10
+          },
+          {
+            "label": "12 marks",
+            "value": 12
+          },
+          {
+            "label": "15 marks",
+            "value": 15
+          },
+          {
+            "label": "Section C · 25 marks",
+            "value": 25
+          }
+        ]
+      },
+      {
+        "key": "Paper 3",
+        "name": "Paper 3",
+        "subtitle": "Microeconomics and Macroeconomics (Synoptic)",
+        "markers": [
+          {
+            "label": "5 marks",
+            "value": 5
+          },
+          {
+            "label": "8 marks",
+            "value": 8
+          },
+          {
+            "label": "12 marks",
+            "value": 12
+          },
+          {
+            "label": "Section B · 25 marks",
+            "value": 25
+          }
+        ]
+      }
+    ]
+  },
+  "exemplarBankAdditions": {
+    "EDEXCEL|Paper 1|5 marks": {
+      "questionLabel": "Q06a — Using a diagram, analyse why the wholesale price of arabica coffee beans rose sharply in 2023. [5 marks]",
+      "scripts": [
+        {
+          "level": "Low",
+          "awarded": 1,
+          "max": 5,
+          "diagram": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20260%22%20width%3D%22300%22%20height%3D%22260%22%20style%3D%22background%3A%23fffefb%22%3E%0A%3Cdefs%3E%3Cmarker%20id%3D%22arrow%22%20markerWidth%3D%228%22%20markerHeight%3D%228%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%2C0%20L6%2C3%20L0%2C6%20Z%22%20fill%3D%22%23b35a1f%22/%3E%3C/marker%3E%3C/defs%3E%0A%3Cline%20x1%3D%2240%22%20y1%3D%22230%22%20x2%3D%2240%22%20y2%3D%2220%22%20stroke%3D%22%23333%22%20stroke-width%3D%221.5%22/%3E%0A%3Cline%20x1%3D%2240%22%20y1%3D%22230%22%20x2%3D%22280%22%20y2%3D%22230%22%20stroke%3D%22%23333%22%20stroke-width%3D%221.5%22/%3E%0A%3Ctext%20x%3D%2210%22%20y%3D%2220%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3E%3C/text%3E%0A%3Ctext%20x%3D%22240%22%20y%3D%22250%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3E%3C/text%3E%0A%3Cline%20x1%3D%2260%22%20y1%3D%2260%22%20x2%3D%22260%22%20y2%3D%22200%22%20stroke%3D%22%232f5fa8%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22255%22%20y%3D%22205%22%20font-size%3D%2211%22%20fill%3D%22%232f5fa8%22%3ES%3C/text%3E%0A%3Cline%20x1%3D%2260%22%20y1%3D%22200%22%20x2%3D%22260%22%20y2%3D%2260%22%20stroke%3D%22%238a1f2b%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22255%22%20y%3D%2260%22%20font-size%3D%2211%22%20fill%3D%22%238a1f2b%22%3ED%3C/text%3E%0A%0A%0A%3C/svg%3E",
+          "lines": [
+            "Bad weather in Brazil meant fewer coffee beans were grown, so the price went up. This is shown on the diagram below."
+          ],
+          "commentary": "A relevant cause is identified (poor harvest), but the diagram is generic and unlabelled — no axes, no curve shift, no equilibrium points — so it earns no diagram-based marks. Awarded 1 mark for the bare knowledge point only."
+        },
+        {
+          "level": "Mid",
+          "awarded": 3,
+          "max": 5,
+          "diagram": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20260%22%20width%3D%22300%22%20height%3D%22260%22%20style%3D%22background%3A%23fffefb%22%3E%0A%3Cdefs%3E%3Cmarker%20id%3D%22arrow%22%20markerWidth%3D%228%22%20markerHeight%3D%228%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%2C0%20L6%2C3%20L0%2C6%20Z%22%20fill%3D%22%23b35a1f%22/%3E%3C/marker%3E%3C/defs%3E%0A%3Cline%20x1%3D%2240%22%20y1%3D%22230%22%20x2%3D%2240%22%20y2%3D%2220%22%20stroke%3D%22%23333%22%20stroke-width%3D%221.5%22/%3E%0A%3Cline%20x1%3D%2240%22%20y1%3D%22230%22%20x2%3D%22280%22%20y2%3D%22230%22%20stroke%3D%22%23333%22%20stroke-width%3D%221.5%22/%3E%0A%3Ctext%20x%3D%2210%22%20y%3D%2220%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3EPrice%3C/text%3E%0A%3Ctext%20x%3D%22240%22%20y%3D%22250%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3EQuantity%3C/text%3E%0A%3Cline%20x1%3D%2260%22%20y1%3D%2260%22%20x2%3D%22260%22%20y2%3D%22200%22%20stroke%3D%22%232f5fa8%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22255%22%20y%3D%22205%22%20font-size%3D%2211%22%20fill%3D%22%232f5fa8%22%3ES%3C/text%3E%0A%3Cline%20x1%3D%2260%22%20y1%3D%22200%22%20x2%3D%22260%22%20y2%3D%2260%22%20stroke%3D%22%238a1f2b%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22255%22%20y%3D%2260%22%20font-size%3D%2211%22%20fill%3D%22%238a1f2b%22%3ED%3C/text%3E%0A%3Cpath%20d%3D%22M150%2C120%20L190%2C120%22%20stroke%3D%22%23b35a1f%22%20stroke-width%3D%222%22%20marker-end%3D%22url%28%23arrow%29%22/%3E%3Ctext%20x%3D%22150%22%20y%3D%22112%22%20font-size%3D%2211%22%3Eshift%20right%3C/text%3E%0A%0A%3C/svg%3E",
+          "lines": [
+            "A poor harvest in Brazil, the world's largest arabica producer, reduced the supply of coffee beans reaching the world market. This is shown on the diagram below as the supply curve shifting to the left, which raises the equilibrium price."
+          ],
+          "commentary": "Correct mechanism (a supply shift, not a demand shift) with labelled axes and the correct curve identified, but no equilibrium points or price/quantity values are marked on the diagram, so it is only partly used. Awarded 3 marks."
+        },
+        {
+          "level": "High",
+          "awarded": 5,
+          "max": 5,
+          "diagram": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20260%22%20width%3D%22300%22%20height%3D%22260%22%20style%3D%22background%3A%23fffefb%22%3E%0A%3Cdefs%3E%3Cmarker%20id%3D%22arrow%22%20markerWidth%3D%228%22%20markerHeight%3D%228%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%2C0%20L6%2C3%20L0%2C6%20Z%22%20fill%3D%22%23b35a1f%22/%3E%3C/marker%3E%3C/defs%3E%0A%3Cline%20x1%3D%2240%22%20y1%3D%22230%22%20x2%3D%2240%22%20y2%3D%2220%22%20stroke%3D%22%23333%22%20stroke-width%3D%221.5%22/%3E%0A%3Cline%20x1%3D%2240%22%20y1%3D%22230%22%20x2%3D%22280%22%20y2%3D%22230%22%20stroke%3D%22%23333%22%20stroke-width%3D%221.5%22/%3E%0A%3Ctext%20x%3D%2210%22%20y%3D%2220%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3EPrice%3C/text%3E%0A%3Ctext%20x%3D%22240%22%20y%3D%22250%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3EQuantity%3C/text%3E%0A%3Cline%20x1%3D%2260%22%20y1%3D%2260%22%20x2%3D%22260%22%20y2%3D%22200%22%20stroke%3D%22%232f5fa8%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22255%22%20y%3D%22205%22%20font-size%3D%2211%22%20fill%3D%22%232f5fa8%22%3ES%3C/text%3E%0A%3Cline%20x1%3D%2260%22%20y1%3D%22200%22%20x2%3D%22260%22%20y2%3D%2260%22%20stroke%3D%22%238a1f2b%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22255%22%20y%3D%2260%22%20font-size%3D%2211%22%20fill%3D%22%238a1f2b%22%3ED%3C/text%3E%0A%3Cpath%20d%3D%22M150%2C120%20L190%2C120%22%20stroke%3D%22%23b35a1f%22%20stroke-width%3D%222%22%20marker-end%3D%22url%28%23arrow%29%22/%3E%3Ctext%20x%3D%22150%22%20y%3D%22112%22%20font-size%3D%2211%22%3Eshift%20right%3C/text%3E%0A%3Ccircle%20cx%3D%22180%22%20cy%3D%22150%22%20r%3D%223%22%20fill%3D%22%23c0392b%22/%3E%3Ctext%20x%3D%22184%22%20y%3D%22148%22%20font-size%3D%2211%22%3EE%3C/text%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22220%22%20cy%3D%22120%22%20r%3D%223%22%20fill%3D%22%232f8f4e%22/%3E%3Ctext%20x%3D%22224%22%20y%3D%22118%22%20font-size%3D%2211%22%3EE1%3C/text%3E%0A%20%20%20%20%20%20%20%20%3Cline%20x1%3D%22180%22%20y1%3D%22150%22%20x2%3D%22180%22%20y2%3D%22230%22%20stroke%3D%22%23999%22%20stroke-dasharray%3D%222%2C2%22/%3E%3Ctext%20x%3D%22170%22%20y%3D%22245%22%20font-size%3D%2210%22%3EQ%3C/text%3E%0A%20%20%20%20%20%20%20%20%3Cline%20x1%3D%22220%22%20y1%3D%22120%22%20x2%3D%22220%22%20y2%3D%22230%22%20stroke%3D%22%23999%22%20stroke-dasharray%3D%222%2C2%22/%3E%3Ctext%20x%3D%22212%22%20y%3D%22245%22%20font-size%3D%2210%22%3EQ1%3C/text%3E%0A%20%20%20%20%20%20%20%20%3Cline%20x1%3D%22180%22%20y1%3D%22150%22%20x2%3D%2240%22%20y2%3D%22150%22%20stroke%3D%22%23999%22%20stroke-dasharray%3D%222%2C2%22/%3E%3Ctext%20x%3D%2215%22%20y%3D%22153%22%20font-size%3D%2210%22%3EP%3C/text%3E%0A%20%20%20%20%20%20%20%20%3Cline%20x1%3D%22220%22%20y1%3D%22120%22%20x2%3D%2240%22%20y2%3D%22120%22%20stroke%3D%22%23999%22%20stroke-dasharray%3D%222%2C2%22/%3E%3Ctext%20x%3D%2215%22%20y%3D%22123%22%20font-size%3D%2210%22%3EP1%3C/text%3E%0A%3C/svg%3E",
+          "lines": [
+            "Brazil supplies around a third of the world's arabica coffee, so a poor harvest there is a significant negative supply shock for the global market. At every price, less coffee is available, shown on the diagram below as the supply curve shifting from S to S1.",
+            "Because demand for coffee is relatively price inelastic in the short run — there are few close substitutes roasters can switch to quickly — the leftward shift in supply causes a proportionately larger rise in price than fall in quantity, moving the market from the original equilibrium E (P, Q) to the new equilibrium E1 (P1, Q1), where P1 is well above P."
+          ],
+          "commentary": "Fully labelled diagram (axes, both curves, both equilibrium points with dashed price/quantity guides) used explicitly within the prose, plus an added point about inelastic short-run demand explaining why the price rise is disproportionately large. Full marks."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 1|1 mark": {
+      "questionLabel": "Q01 — Using Extract C, calculate the percentage increase in the National Living Wage between 2023 and 2024. [1 mark]",
+      "scripts": [
+        {
+          "level": "Low",
+          "awarded": 0,
+          "max": 1,
+          "lines": [
+            "The National Living Wage went up by £1.02."
+          ],
+          "commentary": "Section A calculation items are marked right or wrong — there are no partial-credit bands. Stating the absolute change rather than the percentage change requested earns no credit. Awarded 0 marks."
+        },
+        {
+          "level": "High",
+          "awarded": 1,
+          "max": 1,
+          "lines": [
+            "(11.44 − 10.42) / 10.42 × 100 = 9.8% (to 1 decimal place)."
+          ],
+          "commentary": "Correct method shown and the correct final answer given to an appropriate degree of accuracy. Full marks — as with all Section A calculation items, only the correct final numeric answer (with correct rounding/units) is credited."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 1|4 marks": {
+      "questionLabel": "Q02 — Using Figure 2, explain one likely reason why BrewLink introduced tiered pricing through its loyalty app. [4 marks]",
+      "scripts": [
+        {
+          "level": "Low",
+          "awarded": 1,
+          "max": 4,
+          "lines": [
+            "BrewLink wants to make more money, so it charges some customers less to keep them coming back."
+          ],
+          "commentary": "A vague commercial motive is asserted but no figure from Figure 2 is quoted and no economic mechanism (e.g. price discrimination) is named. Awarded 1 mark — evidence gestured at, no explanation."
+        },
+        {
+          "level": "Mid",
+          "awarded": 2,
+          "max": 4,
+          "lines": [
+            "Figure 2 shows the full price of a medium latte is £3.65, but app users on the student tier pay only £2.92. By charging less to a group of customers who are likely more price-sensitive, BrewLink can capture extra sales it would otherwise lose without cutting the price for everyone."
+          ],
+          "commentary": "Correct data is quoted from Figure 2 and the direction of the reasoning (charging price-sensitive groups less) is right, but the underlying concept of price discrimination is never explicitly named or linked to differences in price elasticity of demand between groups. Awarded 2 marks."
+        },
+        {
+          "level": "High",
+          "awarded": 4,
+          "max": 4,
+          "lines": [
+            "Figure 2 shows BrewLink charges £3.65 for a full-price latte but only £2.92 to app users on the student tier — a discount of over 20%. This is an example of price discrimination: BrewLink is charging different prices to different groups of customers for an identical product, based on their willingness to pay.",
+            "Students typically have lower disposable income and more substitutes available (e.g. cheaper independent cafes near campuses), so their demand for BrewLink coffee is more price elastic than that of full-price customers. By offering a lower price specifically to this more price-sensitive segment, BrewLink can capture additional sales from students who would not have paid £3.65, without needing to lower the price for less price-sensitive full-price customers, thereby increasing total revenue."
+          ],
+          "commentary": "The concept of price discrimination is explicitly and correctly named, the Figure 2 data is used precisely, and the explanation is fully developed by linking the price gap to a difference in price elasticity of demand between customer groups — exactly the mechanism the question requires. Full marks."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 1|8 marks": {
+      "questionLabel": "Q06b — Examine two reasons why BrewLink might want to merge with the overseas chain Java Republic. [8 marks]",
+      "scripts": [
+        {
+          "level": "Low",
+          "awarded": 3,
+          "max": 8,
+          "lines": [
+            "BrewLink might merge with Java Republic to get bigger and make more money. Java Republic already has shops in Europe, so BrewLink could use those shops instead of building new ones.",
+            "Merging also means BrewLink would have more power in the market, which could help it compete with other big coffee chains."
+          ],
+          "commentary": "Two reasons are identified (access to existing overseas outlets; increased market power) but neither is developed with a clear economic mechanism, there is only limited reference to the extract, and there is no evaluation. Awarded 3 marks."
+        },
+        {
+          "level": "Mid",
+          "awarded": 5,
+          "max": 8,
+          "lines": [
+            "One reason for the merger is access to new markets. Java Republic already operates 140 stores across six European countries, so merging lets BrewLink expand internationally without the time and cost of building a new store network from scratch, which should raise revenue.",
+            "A second reason is potential cost savings through economies of scale. A combined firm could negotiate better bulk-buying deals with coffee bean suppliers and spread fixed costs, such as head-office functions, over a larger output, lowering average costs."
+          ],
+          "commentary": "Two distinct, well-explained reasons with a clear link back to the data (140 stores, six countries), but there is no evaluative comment anywhere in the response, so none of the 2 evaluation marks are accessed. Awarded 5 marks — full marks for knowledge/application/analysis, none for evaluation."
+        },
+        {
+          "level": "High",
+          "awarded": 8,
+          "max": 8,
+          "lines": [
+            "One reason for the proposed merger is access to new markets: Java Republic already operates 140 stores across six European countries, so merging lets BrewLink expand abroad immediately rather than bearing the cost and risk of opening new stores itself, which should raise total revenue.",
+            "A second reason is economies of scale: a combined firm can negotiate larger, cheaper bulk contracts with coffee bean suppliers and spread fixed costs, such as head-office and marketing spend, over a much larger output, which should reduce long-run average cost.",
+            "However, both benefits depend on the Competition and Markets Authority not blocking the deal on competition grounds, since the combined UK market share would rise to around 38%, and on the two firms' different store formats and staff cultures being integrated successfully, which past UK retail mergers suggest is not guaranteed."
+          ],
+          "commentary": "Both reasons are explained with full economic mechanisms and specific data references, and the response adds a genuine evaluative comment covering both a regulatory risk and an integration risk, unlocking the full 2 evaluation marks. Full marks."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 1|10 marks": {
+      "questionLabel": "Q06c — Assess the likely impact of the BrewLink-Java Republic merger on economies of scale. [10 marks]",
+      "scripts": [
+        {
+          "level": "Low (Level 1)",
+          "awarded": 2,
+          "max": 10,
+          "lines": [
+            "Economies of scale are when a bigger business can make things cheaper. If BrewLink and Java Republic merge, they will be a bigger business, so they will have economies of scale and be able to sell coffee more cheaply."
+          ],
+          "commentary": "A correct but bare definition with a single unsupported assertion that scale automatically brings lower costs; no named type of economy of scale, no reference to the context, and no evaluation. Awarded 2 marks — Level 1."
+        },
+        {
+          "level": "Mid (Level 2)",
+          "awarded": 5,
+          "max": 10,
+          "lines": [
+            "Economies of scale are the falling average costs a firm experiences as its output rises. After merging, BrewLink would benefit from purchasing economies, since a combined firm buying coffee beans, milk and cups for over 900 stores can negotiate lower unit prices than either firm could alone.",
+            "It would also benefit from technical economies, as a single, larger central roasting facility could be built to supply both chains, spreading the fixed cost of the equipment over a much larger volume of beans roasted."
+          ],
+          "commentary": "Two named, correctly explained types of economy of scale (purchasing and technical) linked to the merger context, but there is no evaluative comment anywhere, so the response is capped at Level 2 despite otherwise solid analysis. Awarded 5 marks."
+        },
+        {
+          "level": "High (Level 3)",
+          "awarded": 9,
+          "max": 10,
+          "lines": [
+            "Economies of scale are the falling long-run average costs a firm experiences as output expands. Purchasing economies are the clearest benefit here: a combined group buying coffee beans, milk and packaging for over 900 stores across the UK and Europe can negotiate significantly lower unit input prices than either chain could alone, directly lowering average cost.",
+            "Technical economies would also arise, since a single larger roasting facility could supply both chains, spreading the fixed cost of expensive roasting equipment over a far larger volume, and managerial economies are possible too, as specialist head-office functions such as marketing and IT no longer need to be duplicated across two separate firms.",
+            "However, the extent of these savings depends on how far the two firms' supply chains and store formats can actually be integrated — Java Republic's stores use a different equipment standard, so retrofitting all 140 European sites would itself be costly and could offset the purchasing savings for several years. There is also a risk of diseconomies of scale, since integrating two large, differently structured organisations often creates coordination and communication problems that raise average costs before they fall."
+          ],
+          "commentary": "Three distinct, well-explained economies of scale (purchasing, technical, managerial) are fully applied to the merger, and the response is genuinely balanced with two developed evaluative points (integration cost risk; diseconomies of scale risk) rather than a single throwaway line. Awarded 9 marks — high Level 3."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 1|12 marks": {
+      "questionLabel": "Q06d — With reference to Figure 2 (BrewLink loyalty-app pricing tiers), discuss whether BrewLink's use of price discrimination is likely to increase its profits. [12 marks]",
+      "scripts": [
+        {
+          "level": "Low (Level 1)",
+          "awarded": 2,
+          "max": 12,
+          "lines": [
+            "Price discrimination is when a business charges different prices to different customers. BrewLink does this with its loyalty app because some customers pay less than others, which should help it make more money."
+          ],
+          "commentary": "A correct but generic definition with no reference to Figure 2's actual tiers, no condition for price discrimination explained (such as the ability to separate markets), and no evaluation. Awarded 2 marks — Level 1."
+        },
+        {
+          "level": "Mid (Level 2)",
+          "awarded": 6,
+          "max": 12,
+          "lines": [
+            "Price discrimination is charging different prices to different consumer groups for an identical product, where the price difference isn't due to cost. Figure 2 shows that BrewLink's loyalty app offers students a discounted price of £2.92 against a full price of £3.65, effectively splitting the market by how price-sensitive different customers are.",
+            "This should increase profit because BrewLink can capture consumer surplus from less price-sensitive full-price customers while still attracting more price-sensitive students who might otherwise not buy at all, increasing total revenue from a given customer base."
+          ],
+          "commentary": "Two conditions are implicitly used (market separation via the app, and different price sensitivities) and there is a clear profit mechanism referencing the actual discount from Figure 2, but there is no evaluative comment, capping the response at Level 2. Awarded 6 marks."
+        },
+        {
+          "level": "High (Level 3)",
+          "awarded": 11,
+          "max": 12,
+          "lines": [
+            "Price discrimination occurs when a firm with market power charges different prices to different groups of consumers for an identical product, where the price difference does not reflect a difference in cost. This requires the firm to have some price-setting power, to be able to separate the market into distinct groups, and for those groups to have different price elasticities of demand.",
+            "BrewLink's app satisfies all three conditions: it has enough brand strength to set prices above marginal cost, the app itself separates the market (only logged-in students see the £2.92 price against £3.65 full price), and students are likely to have more elastic demand for coffee, since they have lower disposable income and more time to seek out cheaper alternatives. By charging closer to what each group is actually willing to pay, BrewLink can capture consumer surplus from less price-sensitive full-price customers while still winning volume from price-sensitive students who might otherwise switch to a cheaper independent cafe, raising total revenue for a similar total cost base.",
+            "However, the strategy's success depends on preventing resale or account-sharing between tiers, which is imperfectly enforced since app accounts are not always checked against student ID at the till. There is also an administrative cost to running the loyalty scheme itself, and if too large a share of customers migrate to the discounted tiers, particularly if non-students find workarounds, the average price captured across all transactions could fall enough to reduce rather than increase overall profit."
+          ],
+          "commentary": "All three conditions for price discrimination are correctly named and explicitly applied to the app's actual tiers, with the profit mechanism (consumer surplus capture) clearly explained. The evaluation is genuinely two-sided — a leakage/enforcement risk and a volume-migration risk — rather than a single generic caveat. Awarded 11 marks — high Level 3."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 1|15 marks": {
+      "questionLabel": "Q06e — Discuss the likely impact of increased market concentration in the UK coffee shop industry on consumer welfare. [15 marks]",
+      "scripts": [
+        {
+          "level": "Low (Level 1)",
+          "awarded": 4,
+          "max": 15,
+          "lines": [
+            "If a few big coffee chains control most of the market, they might charge higher prices because there is less competition. This would be bad for consumers because they would have to pay more for their coffee.",
+            "However, big chains might also be more efficient, which could keep prices lower for consumers."
+          ],
+          "commentary": "A single, correctly directed causal chain (less competition leads to higher prices) is stated but never developed — no reference to Figure 1's market shares, no named market structure, and the counter-point is asserted rather than explained. Awarded 4 marks — Level 1."
+        },
+        {
+          "level": "Mid (Level 2)",
+          "awarded": 9,
+          "max": 15,
+          "lines": [
+            "Figure 1 shows that BrewLink, Costa and Starbucks already control 60% of UK coffee shop outlets between them; if BrewLink's merger with Java Republic goes ahead, the top three chains' combined share would rise further, moving the market closer to a tight oligopoly.",
+            "Higher concentration could harm consumers through higher prices and less choice, since fewer independent decision-makers means firms may compete less aggressively on price, perhaps engaging in tacit collusion instead.",
+            "On the other hand, a merged BrewLink could achieve economies of scale, discussed in Question 6c, and might pass some of these cost savings on to consumers as lower prices, which would be a genuine consumer benefit rather than a harm."
+          ],
+          "commentary": "This covers both sides of the issue with specific use of the Figure 1 data (60% combined share) and links back to the earlier economies-of-scale reasoning, but the response stops at asserting both effects are possible without weighing which is more likely or reaching any judgement, so it remains within Level 2. Awarded 9 marks."
+        },
+        {
+          "level": "High (Level 3)",
+          "awarded": 13,
+          "max": 15,
+          "lines": [
+            "Figure 1 shows the top three chains (BrewLink, Costa, Starbucks) already hold 60% of UK coffee shop outlets; adding Java Republic's stores would push the combined group's share to around 38% on its own, moving the market meaningfully closer to a concentrated oligopoly and increasing the risk of tacit collusion on price, since fewer large firms find it easier to coordinate pricing without needing to communicate explicitly.",
+            "This would likely reduce consumer welfare through higher prices and a weaker competitive incentive to innovate on product range or store quality, since firms facing less rivalry have less need to compete non-price.",
+            "However, the merger could equally benefit consumers if the resulting economies of scale (purchasing and technical, as in 6c) are passed on as lower prices rather than retained as higher profit — which of these occurs typically depends on how contestable the market remains. Crucially, Figure 1 shows independent and other smaller chains still hold 36% of the market, providing a meaningful competitive fringe: if entry and exit remain relatively easy for small independent cafes, this discourages the merged BrewLink from raising prices too far above cost, since customers can switch.",
+            "Overall, the net effect on consumer welfare is ambiguous and depends heavily on the CMA's review: if it approves the deal unconditionally, higher concentration and reduced rivalry are the more likely outcome; if it requires remedies such as store disposals to preserve competition in specific local markets, cost-saving benefits could be realised for consumers without the corresponding loss of competitive pressure."
+          ],
+          "commentary": "This directly matches the top-band standard: two distinct, well-developed chains of reasoning (collusion/reduced rivalry risk vs cost-saving benefit) are both explicitly tied to the Figure 1 data, a genuinely separate point about the competitive fringe of independents is introduced, and the conclusion reaches a supported, conditional judgement (outcome depends on the CMA's specific remedy) rather than a flat 'it depends'. Awarded 13 marks — Level 3."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 1|Section C · 25 marks": {
+      "questionLabel": "Q08 — Evaluate whether the government should intervene more actively to preserve competition in UK retail markets such as the coffee shop industry. [25 marks]",
+      "scripts": [
+        {
+          "level": "Low (Level 1)",
+          "awarded": 6,
+          "max": 25,
+          "lines": [
+            "When big companies merge together, like BrewLink and Java Republic, it can be bad for customers because there might be less choice and higher prices. The government should step in to stop this happening because it protects consumers.",
+            "But sometimes mergers can be good because the bigger company can be more efficient and this could make things cheaper, so maybe the government shouldn't always get involved.",
+            "Overall I think the government should get involved sometimes but not always, because it depends on the situation."
+          ],
+          "commentary": "A basic for/against shape and a hedged conclusion, but neither side is developed beyond assertion, there is no named economic concept (no market structure, no economies of scale, no reference to the stimulus), and the conclusion restates the hedge rather than reasoning through it. Awarded 6 marks — Level 1."
+        },
+        {
+          "level": "Mid (Level 4)",
+          "awarded": 17,
+          "max": 25,
+          "lines": [
+            "Mergers between large retail chains, such as the proposed BrewLink-Java Republic deal, raise a genuine tension between efficiency gains and competition harm. Combining two firms allows economies of scale — purchasing, technical and managerial — which can lower average costs and, if passed on, benefit consumers through lower prices.",
+            "However, mergers also increase market concentration, which can weaken competitive pressure. In a more concentrated market, firms may find it easier to coordinate prices tacitly without explicit collusion, and the incentive to compete on quality, service or innovation weakens when there are fewer serious rivals. This suggests a case for government intervention to prevent excessive concentration.",
+            "The Competition and Markets Authority already reviews large mergers on a case-by-case basis, which is arguably a more proportionate form of intervention than a blanket rule against retail mergers, since it can weigh the specific efficiency gains against the specific competition risk in each case rather than treating all mergers identically.",
+            "Government failure is a real risk with more active intervention, however: reviews take time and cost money, decisions can be wrong in either direction (blocking a merger that would have benefited consumers, or allowing one that harms them), and firms operating in genuinely contestable markets — where entry and exit are easy, such as from independent cafes — may not need intervention at all, since the threat of new entry can discipline pricing regardless of concentration.",
+            "Overall, I think the government's current case-by-case approach through the CMA is broadly appropriate rather than a case for more active blanket intervention, since retail markets vary considerably in how contestable they are, and a targeted approach that considers each merger's specific balance of efficiency gains against competition harm is more likely to protect consumers than either universal approval or universal blocking of large mergers."
+          ],
+          "commentary": "This sits solidly in Level 4: the efficiency-versus-concentration tension is explained with real economic mechanisms (economies of scale named and linked to tacit collusion risk), a specific real-world regulatory institution (the CMA) is used correctly, and a government failure counter-argument is developed rather than asserted. The conclusion reaches a specific, reasoned position (support the existing case-by-case approach) rather than a vague middle ground. What keeps it from Level 5: no direct quantitative data is used anywhere (the response never anchors to Figure 1's market-share figures from earlier in the paper or any other statistic), and the contestability point, while correct, is asserted rather than fully worked through with a mechanism for why the threat of entry disciplines pricing. Awarded 17 marks — mid Level 4."
+        },
+        {
+          "level": "High (Level 5)",
+          "awarded": 22,
+          "max": 25,
+          "lines": [
+            "Mergers between large retail chains create a fundamental economic tension between efficiency gains and the erosion of competitive pressure. On one hand, a merged firm can achieve purchasing, technical and managerial economies of scale, lowering long-run average costs; if these are passed through to consumers via lower prices, the merger raises consumer welfare directly. On the other hand, increased market concentration reduces the number of independent price-setters, making tacit coordination on price easier to sustain without any explicit agreement, which is illegal and rarely provable, but functionally similar to collusion in its effect on consumers.",
+            "The key economic question is therefore not whether concentration rises — it typically does after a merger — but whether the market remains sufficiently contestable afterwards for the threat of entry or rivalry to discipline the merged firm's pricing. Where genuine barriers to entry are low, for example if independent competitors can enter or expand relatively cheaply, the merged firm cannot sustainably price far above cost even with a large market share, because customers can and will switch. Where barriers to entry are high (brand loyalty built through advertising, control of prime retail locations, or contractual ties with suppliers), a merger is far more likely to translate into a lasting loss of consumer welfare.",
+            "The Competition and Markets Authority's existing case-by-case review process is well suited to this problem in principle, since it can investigate the specific contestability of each market rather than applying a blanket rule, and can attach conditions (such as requiring the disposal of overlapping stores in specific local markets where the merger would otherwise create local monopolies) rather than a binary approve/block decision. This is more economically efficient than either universal approval, which risks systematically permitting harmful concentration, or a blanket presumption against retail mergers, which would sacrifice genuine efficiency gains even where competition would not meaningfully suffer.",
+            "However, there is a real government failure risk in more active intervention. CMA investigations are costly and slow, creating regulatory uncertainty that can deter genuinely beneficial mergers from even being proposed. There is also an information problem: regulators cannot perfectly forecast a market's post-merger contestability, meaning decisions will sometimes be wrong in either direction — permitting concentration that later proves harmful, or blocking efficiency gains that would have benefited consumers. A more interventionist default stance increases the frequency of both types of error, not just the type intervention is designed to prevent.",
+            "On balance, I do not think the government should intervene more actively as a general policy stance. The existing targeted, case-by-case approach through the CMA already directly addresses the central economic question — post-merger contestability — on its merits in each case, and a more interventionist default would raise the costs and error rate of regulation without a clear efficiency justification, particularly in retail markets where a meaningful competitive fringe of independent firms already exists to help discipline pricing."
+          ],
+          "commentary": "Full Level 5 standard: the analysis correctly identifies contestability, not concentration itself, as the determining economic variable, and develops this through a genuine mechanism (barriers to entry) rather than assertion. The CMA's remedy powers (conditional approval, store disposals) are used as a specific, developed point rather than a name-drop. The evaluation of government failure is substantive (regulatory uncertainty deterring beneficial mergers; the two-way nature of regulatory error) and the conclusion reaches a clear, fully justified verdict tied directly back to the analysis rather than summarising both sides. Awarded 22 marks — Level 5."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 2|5 marks": {
+      "questionLabel": "Q06a — Using Figure 1, analyse one reason why UK unemployment remained low despite weak GDP growth between 2022 and 2024. [5 marks]",
+      "scripts": [
+        {
+          "level": "Low",
+          "awarded": 1,
+          "max": 5,
+          "lines": [
+            "Unemployment stayed low because businesses kept people employed even though the economy wasn't growing much."
+          ],
+          "commentary": "A plausible direction is asserted but with no named mechanism (e.g. labour hoarding or inactivity), and no reference to Figure 1's actual growth or unemployment figures. Awarded 1 mark."
+        },
+        {
+          "level": "Mid",
+          "awarded": 3,
+          "max": 5,
+          "lines": [
+            "Figure 1 shows real GDP growth slowed to just 0.3% in 2023 and 0.6% in 2024, yet unemployment only rose from 3.7% to 4.3% over the same period — a much smaller change than the growth slowdown might suggest.",
+            "This is partly because firms engaged in labour hoarding, retaining staff during the weak-growth period rather than making them redundant, since rehiring and retraining workers later would be costly if demand picked up again."
+          ],
+          "commentary": "Good use of the specific Figure 1 data and a correctly named, relevant mechanism (labour hoarding), but the explanation of why hoarding occurs is only briefly stated rather than fully developed. Awarded 3 marks."
+        },
+        {
+          "level": "High",
+          "awarded": 5,
+          "max": 5,
+          "lines": [
+            "Figure 1 shows real GDP growth slowed sharply to just 0.3% in 2023 and only 0.6% in 2024, yet the unemployment rate rose only modestly, from 3.7% to 4.3%, a far smaller proportional change than the growth slowdown alone would predict under a simple Okun's Law relationship.",
+            "Extract B offers a key explanation: rising economic inactivity, particularly due to long-term sickness, has removed people from the labour force altogether rather than leaving them unemployed, since the unemployment rate only counts those actively seeking work. At the same time, firms facing continued difficulty filling vacancies in sectors such as healthcare and construction have strong incentives to hoard labour through a temporary growth slowdown, since the cost of making staff redundant and later re-recruiting and retraining in a tight labour market would likely exceed the short-term wage savings."
+          ],
+          "commentary": "Both mechanisms in the extract (rising inactivity removing people from the labour force count; labour hoarding driven by recruitment difficulty) are correctly explained and explicitly linked to the specific Figure 1 figures, with the Okun's Law reference showing precise understanding of why the two series would normally move together more closely. Full marks."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 2|1 mark": {
+      "questionLabel": "Q01 — Using Figure 1, calculate the percentage point change in the UK unemployment rate between 2022 and 2024. [1 mark]",
+      "scripts": [
+        {
+          "level": "Low",
+          "awarded": 0,
+          "max": 1,
+          "lines": [
+            "Unemployment rose by about 16%."
+          ],
+          "commentary": "Section A calculation items are marked right or wrong — there are no partial-credit bands. The question asks for a percentage point change, not a percentage change, so this answer is not credited. Awarded 0 marks."
+        },
+        {
+          "level": "High",
+          "awarded": 1,
+          "max": 1,
+          "lines": [
+            "4.3 − 3.7 = 0.6 percentage points."
+          ],
+          "commentary": "Correct method and the correct final answer expressed in the units requested (percentage points, not a percentage). Full marks."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 2|4 marks": {
+      "questionLabel": "Q02 — Using Figure 2, explain one likely reason why sterling depreciated against the US dollar between 2019 and 2022. [4 marks]",
+      "scripts": [
+        {
+          "level": "Low",
+          "awarded": 1,
+          "max": 4,
+          "lines": [
+            "The pound fell because the UK economy wasn't doing very well after Covid."
+          ],
+          "commentary": "A vague general assertion with no figure quoted from Figure 2 and no named mechanism connecting the UK's trade position to the exchange rate. Awarded 1 mark — evidence gestured at, no explanation."
+        },
+        {
+          "level": "Mid",
+          "awarded": 2,
+          "max": 4,
+          "lines": [
+            "Figure 2 shows the UK's trade deficit in goods widened from -£135bn in 2019 to -£238bn in 2022, the same year sterling fell from £1.38 to £1.24 against the dollar. A bigger deficit means more pounds are being sold to pay for imports, which pushes the value of the pound down."
+          ],
+          "commentary": "The correct Figure 2 data is quoted and the direction of the relationship is right, but the underlying mechanism — a widening deficit increasing the supply of pounds on the foreign exchange market relative to demand — is only partly explained. Awarded 2 marks."
+        },
+        {
+          "level": "High",
+          "awarded": 4,
+          "max": 4,
+          "lines": [
+            "Figure 2 shows the UK's trade deficit in goods widened sharply from -£135bn in 2019 to -£238bn in 2022, the same year sterling depreciated from £1.38 to £1.24 against the US dollar.",
+            "A widening trade deficit means the UK is spending more on imports than it earns from exports, so importers and their banks must sell more pounds on the foreign exchange market to buy the foreign currency needed to pay for those imports. This increases the supply of pounds relative to the demand for pounds (from foreign buyers of UK exports), and given the basic laws of supply and demand, an increase in the supply of a currency relative to demand for it causes its price — the exchange rate — to fall, which is exactly the depreciation shown in Figure 2 over the same period."
+          ],
+          "commentary": "The correct Figure 2 data is used precisely and the explanation is fully developed, tracing the exact supply-and-demand mechanism by which a widening trade deficit leads to currency depreciation, directly answering what the question requires. Full marks."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 2|8 marks": {
+      "questionLabel": "Q06b — Examine two possible causes of the depreciation of sterling against the US dollar shown in Figure 2. [8 marks]",
+      "scripts": [
+        {
+          "level": "Low",
+          "awarded": 3,
+          "max": 8,
+          "lines": [
+            "The pound went down because the UK was buying more from other countries than it was selling to them, so there was less demand for pounds.",
+            "Interest rates might also have had an effect on the exchange rate."
+          ],
+          "commentary": "The trade deficit point is asserted with the wrong direction of mechanism (it is the supply of pounds being sold, not simply 'less demand', though the general idea is on the right track) and the second point is a bare assertion with no explanation or data. Awarded 3 marks."
+        },
+        {
+          "level": "Mid",
+          "awarded": 5,
+          "max": 8,
+          "lines": [
+            "Figure 2 shows the UK's trade deficit in goods widened sharply from -£135bn in 2019 to -£238bn in 2022, the same year sterling fell from £1.38 to £1.24 against the dollar. A larger deficit means more pounds are being sold to buy foreign currency to pay for imports than are being demanded to buy UK exports, increasing the supply of pounds on the foreign exchange market and depreciating the currency.",
+            "A second cause is relative interest rates: if the US Federal Reserve raised interest rates faster than the Bank of England during this period, dollar-denominated assets would offer relatively higher returns, causing an outflow of short-term financial capital from the UK, reducing demand for sterling and depreciating it further."
+          ],
+          "commentary": "Both causes are correctly explained with the right direction of mechanism and the trade deficit point is explicitly anchored to the matching Figure 2 data, but there is no evaluative comment anywhere in the response. Awarded 5 marks — full KAA, no evaluation."
+        },
+        {
+          "level": "High",
+          "awarded": 8,
+          "max": 8,
+          "lines": [
+            "Figure 2 shows the UK's trade deficit in goods widened sharply from -£135bn in 2019 to -£238bn in 2022, precisely the year sterling fell from £1.38 to £1.24 against the dollar. A wider deficit means more sterling is being supplied on the foreign exchange market to pay for imports than is being demanded to buy UK exports, which depreciates the currency.",
+            "A second cause is relative interest rate movements: if the Bank of England raised its Bank Rate more slowly than the US Federal Reserve over this period, dollar assets would offer a relatively higher return, encouraging an outflow of short-term financial ('hot money') capital from the UK towards dollar assets, reducing demand for sterling and depreciating it further.",
+            "However, the size of the 2022 depreciation may also reflect a loss of market confidence beyond these fundamentals — currency markets are highly sensitive to speculative sentiment, and if traders expected the UK's trade position or relative interest rates to worsen further, sterling could fall by more than the current data alone would justify, before partially recovering, as Figure 2 shows happened by 2024."
+          ],
+          "commentary": "Both causes are explained with correct mechanisms and precisely matched to the Figure 2 data (specific years and values), and the evaluative point about speculative sentiment amplifying the fundamentals-driven move is a genuine, well-reasoned addition rather than a generic caveat, also using the later partial recovery in the data as supporting evidence. Full marks."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 2|10 marks": {
+      "questionLabel": "Q06c — Assess the likely impact of a depreciation of the pound on the UK's current account of the balance of payments. [10 marks]",
+      "scripts": [
+        {
+          "level": "Low (Level 1)",
+          "awarded": 2,
+          "max": 10,
+          "lines": [
+            "If the pound is worth less, UK goods are cheaper for foreign buyers and foreign goods are more expensive for UK buyers, so the UK should sell more abroad and buy less from abroad, which would improve the current account."
+          ],
+          "commentary": "The basic direction is correct but stated as an automatic certainty with no reference to elasticity, no use of Figure 2's data, and no evaluation. Awarded 2 marks — Level 1."
+        },
+        {
+          "level": "Mid (Level 2)",
+          "awarded": 6,
+          "max": 10,
+          "lines": [
+            "A weaker pound makes UK exports cheaper in foreign currency terms and imports more expensive in sterling terms. If demand for exports and imports is relatively price elastic, the volume effects should outweigh the price effects, improving the trade balance and therefore the current account.",
+            "However, Figure 2 shows that in 2022, when sterling fell from £1.38 to £1.24, the UK's trade balance in goods actually worsened, from -£153bn to -£238bn, rather than improving as the simple theory would predict."
+          ],
+          "commentary": "The correct condition (elasticity) is named and the data is used accurately to show the theory did not hold in this instance, but the response does not explain why the data contradicts the simple prediction (e.g. inelastic short-run demand, the J-curve), so it remains descriptive rather than fully analytical. Awarded 6 marks."
+        },
+        {
+          "level": "High (Level 3)",
+          "awarded": 9,
+          "max": 10,
+          "lines": [
+            "A weaker pound makes UK exports cheaper in foreign currency and imports more expensive in sterling. Whether this improves the current account depends on the Marshall-Lerner condition: the combined price elasticities of demand for exports and imports must sum to more than one for the volume effects to outweigh the adverse price effect on the value of imports.",
+            "Figure 2 shows that when sterling fell from £1.38 to £1.24 in 2022, the UK's trade balance in goods actually worsened, from -£153bn to -£238bn, the opposite of the simple prediction. This is consistent with the J-curve effect: in the short run, demand for imports and exports tends to be price inelastic, since contracts are already signed and consumption habits take time to adjust, so the balance can worsen immediately after a depreciation before elasticities rise and the balance improves, as later data (2023–2024) partly suggests began to happen.",
+            "However, the 2022 deterioration also coincided with a global spike in energy import costs following disruption to gas supplies, which would have worsened the UK's trade balance in goods regardless of the exchange rate move, making it difficult to isolate how much of the change is due to the depreciation itself versus this separate energy price shock."
+          ],
+          "commentary": "The Marshall-Lerner condition is correctly named and applied, the J-curve is used to explain precisely why the Figure 2 data appears to contradict the simple theory in the short run, and the evaluative point about the confounding energy price shock shows genuine awareness that real-world data reflects multiple simultaneous causes rather than a single clean variable. Awarded 9 marks — high Level 3."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 2|12 marks": {
+      "questionLabel": "Q06d — With the help of a diagram, discuss the likely impact of an increase in government spending on UK economic growth. [12 marks]",
+      "scripts": [
+        {
+          "level": "Low (Level 1)",
+          "awarded": 2,
+          "max": 12,
+          "diagram": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20260%22%20width%3D%22300%22%20height%3D%22260%22%20style%3D%22background%3A%23fffefb%22%3E%0A%3Cdefs%3E%3Cmarker%20id%3D%22arrow2%22%20markerWidth%3D%228%22%20markerHeight%3D%228%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%2C0%20L6%2C3%20L0%2C6%20Z%22%20fill%3D%22%23b35a1f%22/%3E%3C/marker%3E%3C/defs%3E%0A%3Cline%20x1%3D%2240%22%20y1%3D%22230%22%20x2%3D%2240%22%20y2%3D%2220%22%20stroke%3D%22%23333%22%20stroke-width%3D%221.5%22/%3E%0A%3Cline%20x1%3D%2240%22%20y1%3D%22230%22%20x2%3D%22280%22%20y2%3D%22230%22%20stroke%3D%22%23333%22%20stroke-width%3D%221.5%22/%3E%0A%3Ctext%20x%3D%2210%22%20y%3D%2220%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3E%3C/text%3E%0A%3Ctext%20x%3D%22220%22%20y%3D%22250%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3E%3C/text%3E%0A%3Cpath%20d%3D%22M60%2C220%20Q150%2C215%20200%2C120%20Q220%2C80%20235%2C40%22%20stroke%3D%22%232f5fa8%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3Ctext%20x%3D%22238%22%20y%3D%2242%22%20font-size%3D%2211%22%20fill%3D%22%232f5fa8%22%3ELRAS%3C/text%3E%0A%3Cline%20x1%3D%2260%22%20y1%3D%2260%22%20x2%3D%22230%22%20y2%3D%22220%22%20stroke%3D%22%238a1f2b%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22225%22%20y%3D%22225%22%20font-size%3D%2211%22%20fill%3D%22%238a1f2b%22%3EAD%3C/text%3E%0A%0A%0A%3C/svg%3E",
+          "lines": [
+            "If the government spends more money, this adds to aggregate demand, which is shown on the diagram below as AD shifting, and this should cause economic growth."
+          ],
+          "commentary": "The direction is correct but the diagram is generic and unlabelled (no axes, no equilibrium points), and there is no reference to the multiplier or to Figure 1, and no evaluation. Awarded 2 marks — Level 1."
+        },
+        {
+          "level": "Mid (Level 2)",
+          "awarded": 6,
+          "max": 12,
+          "diagram": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20260%22%20width%3D%22300%22%20height%3D%22260%22%20style%3D%22background%3A%23fffefb%22%3E%0A%3Cdefs%3E%3Cmarker%20id%3D%22arrow2%22%20markerWidth%3D%228%22%20markerHeight%3D%228%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%2C0%20L6%2C3%20L0%2C6%20Z%22%20fill%3D%22%23b35a1f%22/%3E%3C/marker%3E%3C/defs%3E%0A%3Cline%20x1%3D%2240%22%20y1%3D%22230%22%20x2%3D%2240%22%20y2%3D%2220%22%20stroke%3D%22%23333%22%20stroke-width%3D%221.5%22/%3E%0A%3Cline%20x1%3D%2240%22%20y1%3D%22230%22%20x2%3D%22280%22%20y2%3D%22230%22%20stroke%3D%22%23333%22%20stroke-width%3D%221.5%22/%3E%0A%3Ctext%20x%3D%2210%22%20y%3D%2220%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3EPrice%20level%3C/text%3E%0A%3Ctext%20x%3D%22220%22%20y%3D%22250%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3EReal%20output%3C/text%3E%0A%3Cpath%20d%3D%22M60%2C220%20Q150%2C215%20200%2C120%20Q220%2C80%20235%2C40%22%20stroke%3D%22%232f5fa8%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3Ctext%20x%3D%22238%22%20y%3D%2242%22%20font-size%3D%2211%22%20fill%3D%22%232f5fa8%22%3ELRAS%3C/text%3E%0A%3Cline%20x1%3D%2260%22%20y1%3D%2260%22%20x2%3D%22230%22%20y2%3D%22220%22%20stroke%3D%22%238a1f2b%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22225%22%20y%3D%22225%22%20font-size%3D%2211%22%20fill%3D%22%238a1f2b%22%3EAD%3C/text%3E%0A%3Cpath%20d%3D%22M190%2C180%20L150%2C180%22%20stroke%3D%22%23b35a1f%22%20stroke-width%3D%222%22%20marker-end%3D%22url%28%23arrow2%29%22/%3E%3Ctext%20x%3D%22140%22%20y%3D%22172%22%20font-size%3D%2210%22%3EAD%20shifts%20left%3C/text%3E%0A%0A%3C/svg%3E",
+          "lines": [
+            "An increase in government spending (G) is a rise in one component of aggregate demand (AD = C + I + G + (X-M)), which shifts the AD curve to the right, shown on the diagram below, raising both real output and the price level.",
+            "This effect is reinforced by the multiplier: the initial injection of government spending becomes income for firms and workers, some of which is then re-spent in further rounds of consumption, so the final rise in AD is larger than the initial increase in G."
+          ],
+          "commentary": "The AD/AS mechanism and the multiplier are both correctly explained and the diagram has labelled axes and the correct curve, but no equilibrium points or price/output values are marked on it, and there is no evaluative comment, capping the response at Level 2. Awarded 6 marks."
+        },
+        {
+          "level": "High (Level 3)",
+          "awarded": 10,
+          "max": 12,
+          "diagram": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20260%22%20width%3D%22300%22%20height%3D%22260%22%20style%3D%22background%3A%23fffefb%22%3E%0A%3Cdefs%3E%3Cmarker%20id%3D%22arrow2%22%20markerWidth%3D%228%22%20markerHeight%3D%228%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%2C0%20L6%2C3%20L0%2C6%20Z%22%20fill%3D%22%23b35a1f%22/%3E%3C/marker%3E%3C/defs%3E%0A%3Cline%20x1%3D%2240%22%20y1%3D%22230%22%20x2%3D%2240%22%20y2%3D%2220%22%20stroke%3D%22%23333%22%20stroke-width%3D%221.5%22/%3E%0A%3Cline%20x1%3D%2240%22%20y1%3D%22230%22%20x2%3D%22280%22%20y2%3D%22230%22%20stroke%3D%22%23333%22%20stroke-width%3D%221.5%22/%3E%0A%3Ctext%20x%3D%2210%22%20y%3D%2220%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3EPrice%20level%3C/text%3E%0A%3Ctext%20x%3D%22220%22%20y%3D%22250%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3EReal%20output%3C/text%3E%0A%3Cpath%20d%3D%22M60%2C220%20Q150%2C215%20200%2C120%20Q220%2C80%20235%2C40%22%20stroke%3D%22%232f5fa8%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3Ctext%20x%3D%22238%22%20y%3D%2242%22%20font-size%3D%2211%22%20fill%3D%22%232f5fa8%22%3ELRAS%3C/text%3E%0A%3Cline%20x1%3D%2260%22%20y1%3D%2260%22%20x2%3D%22230%22%20y2%3D%22220%22%20stroke%3D%22%238a1f2b%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22225%22%20y%3D%22225%22%20font-size%3D%2211%22%20fill%3D%22%238a1f2b%22%3EAD%3C/text%3E%0A%3Cpath%20d%3D%22M190%2C180%20L150%2C180%22%20stroke%3D%22%23b35a1f%22%20stroke-width%3D%222%22%20marker-end%3D%22url%28%23arrow2%29%22/%3E%3Ctext%20x%3D%22140%22%20y%3D%22172%22%20font-size%3D%2210%22%3EAD%20shifts%20left%3C/text%3E%0A%3Ccircle%20cx%3D%22150%22%20cy%3D%22170%22%20r%3D%223%22%20fill%3D%22%23c0392b%22/%3E%3Ctext%20x%3D%22154%22%20y%3D%22168%22%20font-size%3D%2211%22%3EE%3C/text%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22190%22%20cy%3D%22140%22%20r%3D%223%22%20fill%3D%22%232f8f4e%22/%3E%3Ctext%20x%3D%22194%22%20y%3D%22138%22%20font-size%3D%2211%22%3EE1%3C/text%3E%0A%3C/svg%3E",
+          "lines": [
+            "An increase in government spending (G) directly raises aggregate demand (AD = C + I + G + (X-M)), shifting the AD curve to the right, shown on the diagram below as the shift from AD to AD1, moving the economy from equilibrium E to E1, where both real output and the price level rise.",
+            "This initial effect is reinforced by the multiplier: the government spending becomes income for firms and workers, a proportion of which is re-spent on further consumption in subsequent rounds, so the eventual rise in AD, and therefore in real GDP, is larger than the initial injection, with the exact size of the multiplier depending on the marginal propensity to withdraw (through savings, taxation and imports).",
+            "However, the resulting rise in real output rather than just the price level depends on how much spare capacity exists in the economy. Figure 1 shows real GDP contracted by 10.4% in 2020, implying substantial spare capacity existed by 2021, when a spending-led AD boost could plausibly explain much of the 8.7% growth recorded that year. By contrast, if similar government spending were increased in a year closer to full capacity, more of the AD increase would show up as inflation rather than real growth. There is also a crowding-out risk: if the spending is debt-financed, higher government borrowing could raise interest rates and reduce private investment, partially offsetting the intended AD increase."
+          ],
+          "commentary": "The diagram is fully labelled and explicitly referenced (AD to AD1, E to E1), the multiplier is explained with its determinant (marginal propensity to withdraw) rather than just named, and the evaluation is genuinely conditional — correctly using Figure 1's 2020/2021 data to argue the spare-capacity condition was plausibly met then, while also raising crowding-out as a distinct, developed counter-risk. Awarded 10 marks — high Level 3."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 2|15 marks": {
+      "questionLabel": "Q06e — Discuss the extent to which supply-side policies can reduce structural unemployment in the UK. [15 marks]",
+      "scripts": [
+        {
+          "level": "Low (Level 1)",
+          "awarded": 4,
+          "max": 15,
+          "lines": [
+            "Structural unemployment happens when people don't have the right skills for the jobs available. The government could train people so they have the skills employers want, which would reduce structural unemployment.",
+            "This might not work for everyone though, because some people might not want to retrain."
+          ],
+          "commentary": "A correct basic definition and one relevant policy (retraining) are stated, but there is no reference to Extract B's specific sectors, no explanation of the mechanism by which retraining closes the mismatch, and the evaluative point is asserted without development. Awarded 4 marks — Level 1."
+        },
+        {
+          "level": "Mid (Level 2)",
+          "awarded": 8,
+          "max": 15,
+          "lines": [
+            "Structural unemployment arises when there is a mismatch between the skills or location of unemployed workers and the vacancies available, often following the decline of a particular industry. Extract B notes continued vacancy difficulties in healthcare, hospitality and construction, suggesting some UK unemployment may be structural in nature.",
+            "Government-funded retraining schemes and apprenticeships can directly address this by giving workers the specific skills employers in these sectors need, reducing the occupational mismatch and helping fill vacancies without adding to inflationary pressure, unlike a pure demand-side stimulus.",
+            "However, these policies take a long time to have an effect, since retraining a workforce can take months or years, meaning supply-side policy is a slow solution compared with demand management."
+          ],
+          "commentary": "The definition is correctly linked to Extract B's specific sectors and the mechanism (reducing occupational mismatch without adding inflationary pressure) is properly explained, and there is a real evaluative point about time lags. What keeps it in Level 2: only one policy is developed in any depth, and the time-lag evaluation is not connected back to anything specific in the context (e.g. how urgent the current shortages are). Awarded 8 marks."
+        },
+        {
+          "level": "High (Level 3)",
+          "awarded": 12,
+          "max": 15,
+          "lines": [
+            "Structural unemployment arises from a mismatch between the skills or location of unemployed workers and the vacancies available, often following the decline of a particular industry or region. Extract B's evidence of continued vacancy difficulty in healthcare, hospitality and construction is consistent with an occupational mismatch: workers made redundant from declining sectors may simply lack the specific skills these growing sectors need.",
+            "Government-funded retraining schemes and apprenticeships directly address this by upskilling workers for the sectors with vacancies, reducing the mismatch without the inflationary risk of a demand-side stimulus. Geographical mismatch can also be addressed through relocation subsidies, improved transport links to connect workers to jobs in nearby areas, or incentives for firms to open sites in areas of high unemployment.",
+            "However, Extract B also highlights a rise in economic inactivity linked to long-term sickness, which retraining schemes alone do not address, since the barrier here is health and capacity to work rather than a skills or location mismatch; this suggests supply-side policy needs to include health and welfare-to-work support, not skills policy alone, to fully address the UK's non-employment problem.",
+            "A further limitation is time: retraining a workforce, building transport infrastructure or addressing chronic health conditions can take years to show results, meaning supply-side policy is not a fast solution to a currently urgent vacancy problem, unlike (imperfect) short-run demand management."
+          ],
+          "commentary": "This covers a genuine range of supply-side policies (retraining, geographical relocation support) correctly matched to the two distinct types of mismatch, explicitly uses Extract B's inactivity evidence to identify a real gap in a pure skills-focused approach, and the time-lag evaluation is specifically tied to the urgency of the current vacancy problem rather than left generic. What would push this to Level 3 top/near-full marks: a fuller final judgement weighing how much of current unemployment is genuinely structural (as opposed to some other type) is not quite reached. Awarded 12 marks — high Level 3."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 2|Section C · 25 marks": {
+      "questionLabel": "Q07 — Evaluate the view that fiscal policy is more effective than monetary policy in achieving the UK government's macroeconomic objectives. [25 marks]",
+      "scripts": [
+        {
+          "level": "Low (Level 1)",
+          "awarded": 7,
+          "max": 25,
+          "lines": [
+            "Fiscal policy is when the government changes spending or taxes, and monetary policy is when the Bank of England changes interest rates. Fiscal policy could be better because the government can choose exactly where to spend money, like on hospitals or schools, which helps the economy directly.",
+            "Monetary policy might not work as well because changing interest rates affects everyone, not just the areas that need help most.",
+            "However the government already has a lot of debt, so fiscal policy might not be a good idea because it could make the debt even worse.",
+            "Overall it depends on the situation, so both policies have their uses."
+          ],
+          "commentary": "The two policies are correctly distinguished and one genuine point of comparison is raised (targeting) alongside a relevant constraint (existing debt), but nothing is developed with a clear mechanism, there is no reference to the stimulus's actual debt figure, and the conclusion is a generic hedge rather than a reasoned judgement. Awarded 7 marks — Level 1."
+        },
+        {
+          "level": "Mid (Level 4)",
+          "awarded": 16,
+          "max": 25,
+          "lines": [
+            "Fiscal policy involves the government adjusting spending and taxation to influence aggregate demand, while monetary policy involves the Bank of England adjusting interest rates (and, in extremis, using quantitative easing) to the same end. Both aim to achieve the government's macroeconomic objectives of growth, low inflation and low unemployment, but they work through different transmission mechanisms and face different constraints.",
+            "A key advantage of fiscal policy is precise targeting: government spending can be directed at specific sectors or regions with the greatest need, such as infrastructure investment in areas of high structural unemployment, and benefits from a multiplier effect as the initial spending is re-spent through the economy. Monetary policy, by contrast, affects the whole economy uniformly through the cost of borrowing, which may be poorly targeted if only specific regions or sectors are underperforming.",
+            "However, monetary policy has the advantage of speed and independence: the Bank of England's Monetary Policy Committee can adjust interest rates at each meeting without needing legislative approval, whereas fiscal policy changes typically require a Budget and can be subject to political delay. Monetary policy is also less exposed to the political incentive to spend for short-term popularity rather than long-term economic benefit.",
+            "A significant constraint on fiscal policy in the current context is that UK government debt is already close to 100% of GDP, meaning further debt-financed spending increases would raise debt-servicing costs and could risk a loss of investor confidence in UK government bonds if debt is perceived to be on an unsustainable path, a risk demonstrated by market reactions to the UK's 2022 mini-budget.",
+            "Overall, I think monetary policy is likely to be the more practical tool for managing inflation specifically, given its speed and independence, but fiscal policy retains an important role for addressing regional or structural problems that a uniform interest rate cannot target, meaning the two are better viewed as complements than substitutes, with fiscal space genuinely more constrained than in the past given the current level of government debt."
+          ],
+          "commentary": "This is a well-organised Level 4 response: both transmission mechanisms are explained accurately, three distinct genuine points of comparison are developed (targeting, speed/independence, debt constraint), and the debt point is anchored to the stimulus's actual figure and supported with a specific, correct real-world reference (the 2022 mini-budget market reaction). The conclusion reaches a specific, nuanced judgement (monetary policy for inflation management; fiscal policy for structural/regional issues; policies as complements) rather than a flat comparison. What keeps it from Level 5: the analysis of the debt constraint, while well-evidenced, does not fully explore the mechanism by which markets react to debt sustainability concerns (e.g. the cost of borrowing/gilt yields), and no diagram is used anywhere to support the AD-side analysis. Awarded 16 marks — low Level 4."
+        },
+        {
+          "level": "High (Level 5)",
+          "awarded": 21,
+          "max": 25,
+          "lines": [
+            "Fiscal policy involves government adjustment of spending and taxation, while monetary policy involves the Bank of England's control of interest rates and, in extreme circumstances, quantitative easing. Both are directed at the same macroeconomic objectives — sustainable growth, low and stable inflation (the 2% CPI target), and low unemployment — but they differ fundamentally in speed, targeting precision, and the constraints each currently faces.",
+            "Fiscal policy's central advantage is precise targeting combined with the multiplier effect: government spending can be directed specifically at underperforming regions or sectors (for example, capital investment in transport infrastructure in areas of high structural unemployment), and the initial injection generates a larger final rise in aggregate demand as it circulates through successive rounds of induced consumption. Monetary policy cannot replicate this precision, since a single national interest rate affects borrowing costs uniformly across all regions and sectors regardless of local economic conditions, meaning it may be simultaneously too loose for and overheating one region while too tight for a struggling one.",
+            "However, monetary policy has two significant structural advantages in current conditions. First, speed and flexibility: the Bank of England's Monetary Policy Committee meets roughly every six weeks and can adjust rates immediately, whereas fiscal changes generally require a Budget, legislative process and implementation lag, making fiscal policy considerably slower to respond to a rapidly changing economic situation. Second, and more fundamentally, operational independence removes the political incentive that can distort fiscal policy — governments facing elections have historically been tempted towards pro-cyclical spending or tax cuts for short-term popularity rather than the counter-cyclical policy sound macroeconomic management would require, a problem the Bank of England's 1997 operational independence was specifically designed to avoid for monetary policy.",
+            "The most binding constraint on fiscal policy in the current UK context is the level of existing government debt, at close to 100% of GDP. Additional debt-financed spending raises annual debt-servicing costs directly, and if markets judge the UK's fiscal trajectory to be unsustainable, this can trigger a rise in gilt yields (the interest rate the government must pay to borrow), as demonstrated sharply by the market reaction to the UK's September 2022 mini-budget, which itself then raises the cost of servicing existing and new debt further, a genuinely self-reinforcing risk that monetary policy does not carry in the same way since the central bank does not need markets to fund its actions on the same terms.",
+            "On balance, I would judge monetary policy the more effective tool specifically for managing the inflation objective given its speed, independence and lack of a comparable debt constraint, but fiscal policy remains essential, and arguably irreplaceable, for addressing structural and regional imbalances that a single national interest rate mechanically cannot target. Given how constrained fiscal space now is relative to the past, the more realistic and effective approach is a deliberate policy mix, with monetary policy as the primary short-run stabilisation tool and fiscal policy reserved for precisely targeted, high-value supply-side investment rather than broad-based demand stimulus."
+          ],
+          "commentary": "Full Level 5: both mechanisms are explained precisely, three points of comparison are developed with real depth (targeting/multiplier vs uniform reach; speed and the specific political-economy rationale for independence, correctly referencing 1997; the debt constraint developed through the actual transmission mechanism of gilt yields, not just asserted, with the 2022 mini-budget used as specific, accurate supporting evidence). The conclusion reaches a fully justified, specific verdict (monetary policy for inflation management; fiscal policy for targeted supply-side investment; a deliberate policy mix) that flows directly from the analysis rather than restating it. Awarded 21 marks — Level 5."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 3|5 marks": {
+      "questionLabel": "Q01a — Using Figure 1, analyse one reason for the growth in the share of new UK car registrations that are electric. [5 marks]",
+      "scripts": [
+        {
+          "level": "Low",
+          "awarded": 1,
+          "max": 5,
+          "lines": [
+            "Figure 1 shows that electric car sales have gone up a lot since 2018, from 0.7% to 19.6% by 2024. This is probably because more people want to buy electric cars now."
+          ],
+          "commentary": "The data is quoted accurately, but there is no underlying economic cause identified — 'more people want to buy them' restates the trend rather than explaining a reason for it. Awarded 1 mark for accurate data use alone."
+        },
+        {
+          "level": "Mid",
+          "awarded": 3,
+          "max": 5,
+          "lines": [
+            "Figure 1 shows the share of new UK car registrations that are electric rose from 0.7% in 2018 to 19.6% by 2024. One reason for this is government purchase grants, referenced in Extract A, which lowered the effective purchase price of EVs relative to petrol cars and made them more attractive to buyers, particularly before the grants were withdrawn for cars in 2022."
+          ],
+          "commentary": "A genuine economic cause is identified (a price subsidy effect) and correctly linked to the extract and to the data trend, but the explanation does not go on to address why growth continued even after the 2022 withdrawal shown in the data (16.6% to 19.6%), leaving the analysis only partly developed. Awarded 3 marks."
+        },
+        {
+          "level": "High",
+          "awarded": 5,
+          "max": 5,
+          "lines": [
+            "Figure 1 shows the share of new UK car registrations that are electric rose from 0.7% in 2018 to 19.6% by 2024. Government purchase grants, referenced in Extract A, initially reduced the effective price of an EV relative to a petrol equivalent, helping drive the fast early growth shown between 2018 and 2022 (0.7% to 16.6%).",
+            "However, growth continued, albeit at a slower rate, even after grants for cars were withdrawn in 2022 (16.6% to 19.6% by 2024), which is better explained by continued falls in battery production costs and a wider range of models becoming available, both noted in Extract A, which have narrowed the price gap with petrol cars shown in Figure 2 independently of any subsidy, alongside Figure 2's evidence that EVs already offer materially lower running costs (£820 versus £1,450 a year), which strengthens the case for switching on a total-cost-of-ownership basis even without the grant."
+          ],
+          "commentary": "The response correctly distinguishes between the subsidy-driven early growth and the different, cost-and-choice-driven explanation needed for continued growth after 2022, drawing accurately on both Figure 1 and Figure 2 and directly engaging with the shape of the data (the deceleration) rather than treating the trend as a single flat story. Full marks."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 3|8 marks": {
+      "questionLabel": "Q01b — With reference to the extracts, examine the case for continued public subsidy of EV charging infrastructure. [8 marks]",
+      "scripts": [
+        {
+          "level": "Low",
+          "awarded": 2,
+          "max": 8,
+          "lines": [
+            "Charging points are important for electric cars, so the government should help pay for them so that more people can charge their cars easily. This would help more people buy electric cars."
+          ],
+          "commentary": "A generic assertion that charging infrastructure matters, with no named economic concept (no market failure, externality or public good), and no reference to Extract B or Figure 3. Awarded 2 marks."
+        },
+        {
+          "level": "Mid",
+          "awarded": 5,
+          "max": 8,
+          "lines": [
+            "Extract B explains that private charge-point operators have limited incentive to build in less profitable rural or lower-income areas, since they cannot fully capture the wider benefit of a comprehensive, reliable national network. This is a form of market failure, as the free market alone will under-provide charging infrastructure relative to the socially optimal level.",
+            "Figure 3 shows government funding for charge-points rising from £55m in 2020 to £140m in 2024, even as purchase grants for cars were withdrawn entirely, suggesting the government judges infrastructure, rather than the purchase price, to be the area where continued intervention is most needed."
+          ],
+          "commentary": "A relevant market failure argument is made and correctly linked to Extract B, and the Figure 3 trend is used accurately to support the point, but there is no evaluative comment weighing this case against any counter-argument or risk. Awarded 5 marks — full KAA, no evaluation."
+        },
+        {
+          "level": "High",
+          "awarded": 8,
+          "max": 8,
+          "lines": [
+            "Extract B explains that private charge-point operators have limited incentive to build in less profitable rural or lower-income areas, since an individual operator cannot capture the wider social benefit of a comprehensive, reliable national charging network that benefits all current and future EV drivers, not just the customers of that specific charge-point. This is consistent with the network having public-good-like characteristics: the benefit of a reliable national network is at least partially non-excludable across drivers, meaning the free market alone will under-provide it relative to the socially optimal level — a market failure justifying government involvement.",
+            "Figure 3 supports the case for this specific type of intervention: government charge-point funding rose from £55m (2020) to £140m (2024) even as car purchase grants were phased out entirely by 2022, suggesting policymakers have judged infrastructure provision, rather than the purchase price itself, to be the area of market failure most in need of continued correction.",
+            "However, there is a real risk of government failure in how this subsidy is targeted: if funding is not carefully directed towards genuinely underserved rural and lower-income areas specifically, it risks subsidising charge-point installation in locations, such as parts of London and the South East already noted in Extract B as having strong provision, that private operators would likely have built anyway, wasting public money on infrastructure with no market failure to correct in the first place."
+          ],
+          "commentary": "The market failure argument is precisely developed (public-good characteristics correctly identified rather than just asserted), Figure 3 is used as specific corroborating evidence for the particular claim being made, and the evaluation is a genuine, well-targeted government failure risk (misallocated subsidy crowding out otherwise-viable private investment) rather than a generic caveat. Full marks."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 3|12 marks": {
+      "questionLabel": "Q01c — Discuss the likely impact on the market for petrol-powered cars of a rapid increase in the adoption of electric vehicles. [12 marks]",
+      "scripts": [
+        {
+          "level": "Low (Level 1)",
+          "awarded": 3,
+          "max": 12,
+          "lines": [
+            "If more people buy electric cars, fewer people will want petrol cars, so demand for petrol cars will fall. This would probably make petrol cars cheaper."
+          ],
+          "commentary": "The basic substitute relationship is correctly identified and the direction of the price effect is right, but there is no diagram, no reference to Figure 1's actual data, and no evaluation. Awarded 3 marks — Level 1."
+        },
+        {
+          "level": "Mid (Level 2)",
+          "awarded": 7,
+          "max": 12,
+          "lines": [
+            "Electric and petrol cars are substitute goods. Figure 1 shows EVs rising from 0.7% to 19.6% of new registrations between 2018 and 2024, meaning demand for petrol cars has correspondingly fallen over the same period as buyers switch, shifting the demand curve for petrol cars to the left and reducing both their equilibrium price and quantity sold.",
+            "This is also likely to reduce demand in complementary markets such as petrol retail and combustion-engine servicing, which could reduce employment in these sectors over time."
+          ],
+          "commentary": "Correct use of the substitute-goods concept and the Figure 1 data to support the direction of the shift, with a reasonable secondary point about complementary markets, but there is no diagram and no evaluative comment weighing how significant or fast this effect is likely to be. Awarded 7 marks."
+        },
+        {
+          "level": "High (Level 3)",
+          "awarded": 11,
+          "max": 12,
+          "lines": [
+            "Electric and petrol cars are substitute goods, so as EV adoption rises, demand for petrol cars falls at every price, shifting their demand curve to the left; Figure 1 shows EVs rose from 0.7% to 19.6% of new registrations between 2018 and 2024, implying a corresponding relative decline in petrol car demand over the same period, which should reduce both the equilibrium price and quantity of new petrol cars sold.",
+            "This has second-round effects in complementary markets: falling demand for petrol cars reduces demand for petrol/diesel fuel retail and combustion-engine servicing, both complements in consumption to running a petrol car, with potential knock-on effects for employment in these sectors. Second-hand petrol car resale values could also weaken as buyers increasingly anticipate a shrinking future market, a negative wealth effect for current owners.",
+            "However, Figure 1 shows the rate of increase in EV share slowing after 2022 (a 10-percentage-point rise from 2018–2022 versus only 3 points from 2022–2024), suggesting the impact on the petrol car market may be materialising more gradually than a simple straight-line projection from the early data would imply, particularly while Figure 2 shows EVs still carry a higher upfront price (£34,000 vs £28,500) that continues to deter many private buyers even as running costs favour EVs."
+          ],
+          "commentary": "The substitute relationship and its market-diagram implications are explained precisely and tied to specific Figure 1 data, a genuine second-round effect (complementary markets, resale values) is developed rather than just asserted, and the evaluation directly engages with the deceleration visible in the data alongside Figure 2's continued price gap, rather than assuming the trend continues in a straight line. What is missing for full marks is an explicit diagram. Awarded 11 marks — high Level 3."
+        }
+      ]
+    },
+    "EDEXCEL|Paper 3|Section B · 25 marks": {
+      "questionLabel": "Q02e — Evaluate the view that government subsidies are the most effective way of achieving a faster transition to electric vehicles in the UK. [25 marks]",
+      "scripts": [
+        {
+          "level": "Low (Level 1)",
+          "awarded": 6,
+          "max": 25,
+          "lines": [
+            "Subsidies help people buy electric cars because they make them cheaper, which means more people can afford them. This should help more people switch from petrol cars to electric ones, which is good for the environment.",
+            "But subsidies cost the government money, so they might not be able to keep giving them out forever.",
+            "Overall subsidies are probably a good idea because they help the environment, even though they cost money."
+          ],
+          "commentary": "A basic cost-benefit shape is present but neither side is developed with any named economic concept (no externality, no market failure, no reference to any of the four extracts or figures), and the conclusion simply restates the opening assertion. Awarded 6 marks — Level 1."
+        },
+        {
+          "level": "Mid (Level 4)",
+          "awarded": 16,
+          "max": 25,
+          "lines": [
+            "Petrol and diesel cars generate negative externalities — air pollution and carbon emissions — that are not reflected in their market price, as Extract D explains. Without correction, the free market will under-price petrol cars relative to their true social cost and will under-provide the lower-externality alternative, EVs, relative to the socially optimal level. A purchase subsidy is a standard Pigouvian-style response, directly lowering the effective price of the alternative with fewer negative externalities.",
+            "Figure 3 shows the government has also funded public charging infrastructure specifically, rising from £55m to £140m between 2020 and 2024, which addresses a separate market failure identified in Extract B: charge-point operators under-provide reliable national coverage because they cannot capture the full social benefit of a comprehensive network, meaning subsidy for infrastructure and subsidy for vehicle purchase are addressing two distinct problems, not one.",
+            "However, Extract D also raises a genuine government failure concern: purchase grants for cars were withdrawn in 2022 despite EVs still carrying a substantially higher price than petrol equivalents in 2024 (Figure 2: £34,000 vs £28,500), which may have slowed adoption specifically among price-sensitive private buyers, even as Figure 1 shows overall growth continuing, albeit more slowly than before 2022.",
+            "An alternative or complementary approach would be regulation, such as a legally binding phase-out date for new petrol and diesel car sales, which guarantees the transition regardless of how price-sensitive consumers are, unlike a subsidy whose effectiveness depends on consumers actually responding to the price signal.",
+            "Overall, I think subsidy has been reasonably effective for infrastructure, where the market failure argument is clear and ongoing, but less well-judged for vehicle purchase, where withdrawing support in 2022 while a large price gap remained looks like a timing failure; a combination of continued, better-targeted purchase support for lower-income buyers alongside firm regulatory deadlines is likely to be more effective than relying on subsidy alone."
+          ],
+          "commentary": "This is a well-developed Level 4 response: the market failure case is correctly explained using genuine economic reasoning (not just asserted), and crucially the response identifies that Extracts B and D describe two distinct market failures (infrastructure vs purchase price) rather than treating subsidy as a single undifferentiated policy, which shows a sophisticated reading of the stimulus. The government failure point is specifically evidenced with Figure 2's price gap. The conclusion reaches a genuinely differentiated, specific judgement (subsidy justified for infrastructure, less well-judged for purchase timing; regulation as a complement) rather than a single verdict on 'subsidy' as one thing. What keeps it from Level 5: Extract C's supply-chain/exchange-rate dimension is not used at all, so the response, while excellent on the market-failure question, does not fully exploit the paper's synoptic (Theme 4/exchange rate) potential. Awarded 16 marks — low Level 4."
+        },
+        {
+          "level": "High (Level 5)",
+          "awarded": 22,
+          "max": 25,
+          "lines": [
+            "The case for subsidy rests on correcting a genuine market failure: petrol and diesel cars generate negative externalities, principally air pollution and carbon emissions, that are not reflected in their market price (Extract D). Left uncorrected, the free market produces too many petrol cars and too few EVs relative to the socially optimal outcome, since consumers and manufacturers do not bear the external cost of the emissions the market is generating. A subsidy that lowers the effective price of the lower-externality alternative is a standard, theoretically sound response to this specific market failure.",
+            "Crucially, the extracts describe two distinct market failures being addressed by two distinct forms of subsidy, and evaluating them separately produces different conclusions. Figure 3 shows charge-point funding rising steadily from £55m to £140m (2020–2024) even as vehicle purchase grants were phased out entirely by 2022; this is well-justified given Extract B's explanation that charging infrastructure has public-good-like characteristics — individual private operators cannot capture the wider social benefit of comprehensive network coverage, so the market failure here is persistent and the case for ongoing subsidy remains strong. The case for vehicle-purchase subsidy is comparatively weaker in its execution: Extract D notes grants were withdrawn in 2022 despite Figure 2 showing EVs still cost £5,500 more upfront than petrol equivalents in 2024, a possible case of government failure through poor policy timing that removed price support from exactly the price-sensitive private buyers Extract A identifies as lagging furthest behind company-car adoption.",
+            "An important synoptic consideration is that EV policy success is not purely a matter of UK domestic subsidy design. Extract C notes the new UK battery gigafactory's viability depends on global lithium prices and the sterling/dollar exchange rate, since raw materials are imported and priced in dollars. A sterling depreciation, for reasons entirely unconnected to EV policy, would raise battery input costs and could undermine the competitiveness of UK-manufactured EVs regardless of how well-designed the domestic subsidy regime is, illustrating that subsidy alone cannot guarantee a successful transition if it is undermined by exchange rate or global commodity price movements outside the government's control.",
+            "A regulatory alternative, such as a legally binding phase-out date for new petrol and diesel car sales, would guarantee the transition's endpoint regardless of consumer price sensitivity, which a subsidy cannot do if demand proves more inelastic than expected, but regulation lacks a subsidy's ability to directly correct the underlying externality mispricing and could be perceived as a blunter, less flexible instrument, particularly if imposed before charging infrastructure and affordability genuinely catch up.",
+            "Overall, subsidy is the more theoretically appropriate tool specifically because it directly targets the underlying market failure (externality mispricing and infrastructure under-provision) rather than simply mandating an outcome, and the evidence suggests it has worked well for infrastructure specifically. However, its practical effectiveness for the purchase-price side of the transition has been undermined by questionable withdrawal timing, and its ultimate success remains partly hostage to global commodity and currency movements outside domestic policy control; the most effective approach is therefore not subsidy alone but a combination of well-targeted, sustained purchase support for price-sensitive buyers, continued infrastructure subsidy, and a firm regulatory backstop to guarantee the transition's pace regardless of how these other factors evolve."
+          ],
+          "commentary": "Full Level 5 standard: the market failure case is precisely argued, and the response goes further than the mid-band answer by genuinely engaging with Extract C's supply-chain/exchange-rate dimension as a substantive synoptic point (linking Theme 4 international economics directly back to the domestic Theme 1/3 subsidy question), not just mentioning it in passing. The government failure evidence (Figure 2's persisting £5,500 gap) is used with precision, and the conclusion reaches a fully justified, multi-part verdict that integrates every extract rather than treating them as separate, disconnected points. Awarded 22 marks — Level 5."
+        }
+      ]
+    }
+  },
+  "caseMaterialsAdditions": {
+    "EDEXCEL|Paper 1|5 marks": {
+      "extracts": {
+        "title": "Context — BrewLink and the UK coffee shop market",
+        "figures": [
+          {
+            "caption": "Figure 1: UK high-street coffee shop chains, market share by number of outlets, 2024",
+            "rows": [
+              [
+                "Chain",
+                "Outlets",
+                "Market share (%)"
+              ],
+              [
+                "BrewLink",
+                "640",
+                "19"
+              ],
+              [
+                "Costa",
+                "2,400",
+                "28"
+              ],
+              [
+                "Starbucks",
+                "1,100",
+                "13"
+              ],
+              [
+                "Java Republic (proposed merger partner)",
+                "140",
+                "4"
+              ],
+              [
+                "Independent / other chains",
+                "-",
+                "36"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 2: BrewLink loyalty-app pricing tiers, medium latte, 2024",
+            "rows": [
+              [
+                "Customer group",
+                "Price"
+              ],
+              [
+                "Full-price (no app)",
+                "£3.65"
+              ],
+              [
+                "App user, standard tier",
+                "£3.25"
+              ],
+              [
+                "App user, student tier",
+                "£2.92"
+              ],
+              [
+                "App user, 10th-drink-free reward",
+                "effectively £3.29 average"
+              ]
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "heading": "Extract B: A merger to go global",
+            "lines": 1,
+            "text": "In early 2024, BrewLink announced a proposed merger with Java Republic, a coffee chain operating 140 stores across six European countries. BrewLink's directors argued the deal would let the combined group expand internationally far more quickly than opening new stores from scratch, while also creating opportunities to cut costs by combining the two firms' coffee bean purchasing and roasting operations.\n\nIf approved, the merged group's UK market share (including Java Republic's small existing UK footprint) would rise to around 38%, prompting some industry commentators to question whether the Competition and Markets Authority (CMA) might investigate the deal on competition grounds."
+          },
+          {
+            "heading": "Extract C: Baristas and the National Living Wage",
+            "lines": 1,
+            "text": "Most BrewLink baristas are paid at or close to the National Living Wage, which rose from £10.42 to £11.44 an hour between 2023 and 2024. BrewLink has said it will absorb the increased wage bill through efficiency savings rather than raising prices, but some franchisees have warned that further wage rises could force them to cut staff hours or automate more of the ordering process, for example through self-service kiosks."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "points",
+        "bands": [
+          {
+            "label": "5 marks",
+            "desc": "Accurate, fully labelled diagram (correct curve shift, both equilibria marked) AND a clear, correctly directed explanation of the cause."
+          },
+          {
+            "label": "3–4 marks",
+            "desc": "Diagram shows the correct shift with labelled axes but incomplete labelling of equilibrium points, OR a clear explanation with only a partially accurate diagram."
+          },
+          {
+            "label": "1–2 marks",
+            "desc": "Relevant cause identified with little or no diagram support, OR a generic/unlabelled diagram with minimal explanation."
+          }
+        ],
+        "indicative": [
+          "Poor Brazilian harvest reduces global supply of arabica beans.",
+          "Diagram: supply curve (S to S1) shifts left; equilibrium price rises from P to P1.",
+          "Coffee demand is relatively price inelastic in the short run, so price rises proportionately more than quantity falls."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 1|1 mark": {
+      "extracts": {
+        "title": "Context — BrewLink and the UK coffee shop market",
+        "figures": [],
+        "passages": [
+          {
+            "heading": "Extract C: Baristas and the National Living Wage",
+            "lines": 1,
+            "text": "Most BrewLink baristas are paid at or close to the National Living Wage, which rose from £10.42 to £11.44 an hour between 2023 and 2024. BrewLink has said it will absorb the increased wage bill through efficiency savings rather than raising prices, but some franchisees have warned that further wage rises could force them to cut staff hours or automate more of the ordering process, for example through self-service kiosks."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "points",
+        "bands": [
+          {
+            "label": "1 mark",
+            "desc": "Correct answer (9.8%), to one decimal place."
+          },
+          {
+            "label": "0 marks",
+            "desc": "Incorrect answer, OR correct method but wrong final figure, OR answer given as an absolute change rather than a percentage."
+          }
+        ],
+        "indicative": [
+          "Calculation: (11.44 − 10.42) / 10.42 × 100 = 9.8%."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 1|4 marks": {
+      "extracts": {
+        "title": "Context — BrewLink and the UK coffee shop market",
+        "figures": [
+          {
+            "caption": "Figure 2: BrewLink loyalty-app pricing tiers, medium latte, 2024",
+            "rows": [
+              [
+                "Customer group",
+                "Price"
+              ],
+              [
+                "Full-price (no app)",
+                "£3.65"
+              ],
+              [
+                "App user, standard tier",
+                "£3.25"
+              ],
+              [
+                "App user, student tier",
+                "£2.92"
+              ],
+              [
+                "App user, 10th-drink-free reward",
+                "effectively £3.29 average"
+              ]
+            ]
+          }
+        ],
+        "passages": []
+      },
+      "markScheme": {
+        "type": "points",
+        "bands": [
+          {
+            "label": "4 marks",
+            "desc": "Clear identification of relevant evidence from Figure 2 AND a clear explanation of why BrewLink introduced tiered pricing (e.g. price discrimination linked to differing price elasticity of demand)."
+          },
+          {
+            "label": "3 marks",
+            "desc": "Relevant evidence identified with explanation that is only partially developed."
+          },
+          {
+            "label": "2 marks",
+            "desc": "Some relevant evidence identified with limited explanation, OR full explanation with no data quoted."
+          },
+          {
+            "label": "1 mark",
+            "desc": "Evidence identified that does not clearly support the claim, with no explanation."
+          }
+        ],
+        "indicative": [
+          "Full price £3.65 vs student-tier price £2.92 — a discount of over 20%.",
+          "This is price discrimination: charging different prices to different customer groups for the same product.",
+          "Students are likely more price-sensitive (more elastic demand, more substitutes), so a lower price captures sales that would otherwise be lost.",
+          "Allows BrewLink to increase total revenue without cutting the price for less price-sensitive full-price customers."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 1|8 marks": {
+      "extracts": {
+        "title": "Context — BrewLink and the UK coffee shop market",
+        "figures": [
+          {
+            "caption": "Figure 1: UK high-street coffee shop chains, market share by number of outlets, 2024",
+            "rows": [
+              [
+                "Chain",
+                "Outlets",
+                "Market share (%)"
+              ],
+              [
+                "BrewLink",
+                "640",
+                "19"
+              ],
+              [
+                "Costa",
+                "2,400",
+                "28"
+              ],
+              [
+                "Starbucks",
+                "1,100",
+                "13"
+              ],
+              [
+                "Java Republic (proposed merger partner)",
+                "140",
+                "4"
+              ],
+              [
+                "Independent / other chains",
+                "-",
+                "36"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 2: BrewLink loyalty-app pricing tiers, medium latte, 2024",
+            "rows": [
+              [
+                "Customer group",
+                "Price"
+              ],
+              [
+                "Full-price (no app)",
+                "£3.65"
+              ],
+              [
+                "App user, standard tier",
+                "£3.25"
+              ],
+              [
+                "App user, student tier",
+                "£2.92"
+              ],
+              [
+                "App user, 10th-drink-free reward",
+                "effectively £3.29 average"
+              ]
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "heading": "Extract B: A merger to go global",
+            "lines": 1,
+            "text": "In early 2024, BrewLink announced a proposed merger with Java Republic, a coffee chain operating 140 stores across six European countries. BrewLink's directors argued the deal would let the combined group expand internationally far more quickly than opening new stores from scratch, while also creating opportunities to cut costs by combining the two firms' coffee bean purchasing and roasting operations.\n\nIf approved, the merged group's UK market share (including Java Republic's small existing UK footprint) would rise to around 38%, prompting some industry commentators to question whether the Competition and Markets Authority (CMA) might investigate the deal on competition grounds."
+          },
+          {
+            "heading": "Extract C: Baristas and the National Living Wage",
+            "lines": 1,
+            "text": "Most BrewLink baristas are paid at or close to the National Living Wage, which rose from £10.42 to £11.44 an hour between 2023 and 2024. BrewLink has said it will absorb the increased wage bill through efficiency savings rather than raising prices, but some franchisees have warned that further wage rises could force them to cut staff hours or automate more of the ordering process, for example through self-service kiosks."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "levels",
+        "levels": [
+          {
+            "level": 3,
+            "range": "6–8",
+            "bullets": [
+              "Two distinct reasons identified and well explained with a clear economic mechanism",
+              "Good, specific application to BrewLink/Java Republic and Figure 1/Extract B",
+              "Includes at least one developed evaluative comment (2 marks available)"
+            ]
+          },
+          {
+            "level": 2,
+            "range": "3–5",
+            "bullets": [
+              "One or two reasons identified with reasonable explanation",
+              "Some application to the context",
+              "Little or no evaluation"
+            ]
+          },
+          {
+            "level": 1,
+            "range": "1–2",
+            "bullets": [
+              "Reason(s) identified but not developed",
+              "Little or no application to the context",
+              "No evaluation"
+            ]
+          }
+        ],
+        "indicative": [
+          "Access to Java Republic's existing 140 European stores — faster international expansion than organic growth.",
+          "Economies of scale: joint purchasing of coffee beans and shared roasting capacity, lowering average costs.",
+          "Evaluation: CMA competition concern given ~38% combined UK market share; integration/culture-clash risk."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 1|10 marks": {
+      "extracts": {
+        "title": "Context — BrewLink and the UK coffee shop market",
+        "figures": [
+          {
+            "caption": "Figure 1: UK high-street coffee shop chains, market share by number of outlets, 2024",
+            "rows": [
+              [
+                "Chain",
+                "Outlets",
+                "Market share (%)"
+              ],
+              [
+                "BrewLink",
+                "640",
+                "19"
+              ],
+              [
+                "Costa",
+                "2,400",
+                "28"
+              ],
+              [
+                "Starbucks",
+                "1,100",
+                "13"
+              ],
+              [
+                "Java Republic (proposed merger partner)",
+                "140",
+                "4"
+              ],
+              [
+                "Independent / other chains",
+                "-",
+                "36"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 2: BrewLink loyalty-app pricing tiers, medium latte, 2024",
+            "rows": [
+              [
+                "Customer group",
+                "Price"
+              ],
+              [
+                "Full-price (no app)",
+                "£3.65"
+              ],
+              [
+                "App user, standard tier",
+                "£3.25"
+              ],
+              [
+                "App user, student tier",
+                "£2.92"
+              ],
+              [
+                "App user, 10th-drink-free reward",
+                "effectively £3.29 average"
+              ]
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "heading": "Extract B: A merger to go global",
+            "lines": 1,
+            "text": "In early 2024, BrewLink announced a proposed merger with Java Republic, a coffee chain operating 140 stores across six European countries. BrewLink's directors argued the deal would let the combined group expand internationally far more quickly than opening new stores from scratch, while also creating opportunities to cut costs by combining the two firms' coffee bean purchasing and roasting operations.\n\nIf approved, the merged group's UK market share (including Java Republic's small existing UK footprint) would rise to around 38%, prompting some industry commentators to question whether the Competition and Markets Authority (CMA) might investigate the deal on competition grounds."
+          },
+          {
+            "heading": "Extract C: Baristas and the National Living Wage",
+            "lines": 1,
+            "text": "Most BrewLink baristas are paid at or close to the National Living Wage, which rose from £10.42 to £11.44 an hour between 2023 and 2024. BrewLink has said it will absorb the increased wage bill through efficiency savings rather than raising prices, but some franchisees have warned that further wage rises could force them to cut staff hours or automate more of the ordering process, for example through self-service kiosks."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "levels",
+        "levels": [
+          {
+            "level": 3,
+            "range": "8–10",
+            "bullets": [
+              "At least two named, correctly explained types of economy of scale, well applied to the merger",
+              "Good use of Figure 1/Extract B context",
+              "Balanced, developed evaluation (e.g. diseconomies risk, integration cost) worth up to 4 marks"
+            ]
+          },
+          {
+            "level": 2,
+            "range": "4–7",
+            "bullets": [
+              "One or two types of economy of scale identified and explained with reasonable application",
+              "Little or no evaluation"
+            ]
+          },
+          {
+            "level": 1,
+            "range": "1–3",
+            "bullets": [
+              "Generic assertion that bigger firms have lower costs, with little explanation or application"
+            ]
+          }
+        ],
+        "indicative": [
+          "Purchasing economies: bulk buying of beans, milk and packaging across 900+ combined stores.",
+          "Technical economies: a single larger roasting facility spreads fixed equipment costs over more output.",
+          "Managerial economies: shared head-office functions (marketing, IT, HR) no longer duplicated.",
+          "Evaluation: integration/retrofitting costs across different store formats; risk of diseconomies of scale from coordination problems."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 1|12 marks": {
+      "extracts": {
+        "title": "Context — BrewLink and the UK coffee shop market",
+        "figures": [
+          {
+            "caption": "Figure 1: UK high-street coffee shop chains, market share by number of outlets, 2024",
+            "rows": [
+              [
+                "Chain",
+                "Outlets",
+                "Market share (%)"
+              ],
+              [
+                "BrewLink",
+                "640",
+                "19"
+              ],
+              [
+                "Costa",
+                "2,400",
+                "28"
+              ],
+              [
+                "Starbucks",
+                "1,100",
+                "13"
+              ],
+              [
+                "Java Republic (proposed merger partner)",
+                "140",
+                "4"
+              ],
+              [
+                "Independent / other chains",
+                "-",
+                "36"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 2: BrewLink loyalty-app pricing tiers, medium latte, 2024",
+            "rows": [
+              [
+                "Customer group",
+                "Price"
+              ],
+              [
+                "Full-price (no app)",
+                "£3.65"
+              ],
+              [
+                "App user, standard tier",
+                "£3.25"
+              ],
+              [
+                "App user, student tier",
+                "£2.92"
+              ],
+              [
+                "App user, 10th-drink-free reward",
+                "effectively £3.29 average"
+              ]
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "heading": "Extract B: A merger to go global",
+            "lines": 1,
+            "text": "In early 2024, BrewLink announced a proposed merger with Java Republic, a coffee chain operating 140 stores across six European countries. BrewLink's directors argued the deal would let the combined group expand internationally far more quickly than opening new stores from scratch, while also creating opportunities to cut costs by combining the two firms' coffee bean purchasing and roasting operations.\n\nIf approved, the merged group's UK market share (including Java Republic's small existing UK footprint) would rise to around 38%, prompting some industry commentators to question whether the Competition and Markets Authority (CMA) might investigate the deal on competition grounds."
+          },
+          {
+            "heading": "Extract C: Baristas and the National Living Wage",
+            "lines": 1,
+            "text": "Most BrewLink baristas are paid at or close to the National Living Wage, which rose from £10.42 to £11.44 an hour between 2023 and 2024. BrewLink has said it will absorb the increased wage bill through efficiency savings rather than raising prices, but some franchisees have warned that further wage rises could force them to cut staff hours or automate more of the ordering process, for example through self-service kiosks."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "levels",
+        "levels": [
+          {
+            "level": 3,
+            "range": "9–12",
+            "bullets": [
+              "Accurate definition of price discrimination with conditions required for it to work",
+              "Good use of Figure 2's actual pricing tiers",
+              "Well-developed, balanced evaluation worth up to 4 marks"
+            ]
+          },
+          {
+            "level": 2,
+            "range": "4–8",
+            "bullets": [
+              "Reasonable explanation of price discrimination with some use of Figure 2",
+              "Limited or no evaluation"
+            ]
+          },
+          {
+            "level": 1,
+            "range": "1–3",
+            "bullets": [
+              "Generic definition of price discrimination with little or no use of the data"
+            ]
+          }
+        ],
+        "indicative": [
+          "Conditions: market power to set price above marginal cost; ability to separate markets (via the app); different price elasticities of demand between groups.",
+          "Figure 2: students pay £2.92 vs £3.65 full price — a ~20% discount aimed at more price-sensitive students.",
+          "Profit rises if it captures consumer surplus from inelastic full-price customers while attracting extra price-sensitive custom that would otherwise be lost.",
+          "Evaluation: risk of resale/sharing of app discounts; loyalty schemes also carry data and administration costs; depends on how price elastic each group actually is."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 1|15 marks": {
+      "extracts": {
+        "title": "Context — BrewLink and the UK coffee shop market",
+        "figures": [
+          {
+            "caption": "Figure 1: UK high-street coffee shop chains, market share by number of outlets, 2024",
+            "rows": [
+              [
+                "Chain",
+                "Outlets",
+                "Market share (%)"
+              ],
+              [
+                "BrewLink",
+                "640",
+                "19"
+              ],
+              [
+                "Costa",
+                "2,400",
+                "28"
+              ],
+              [
+                "Starbucks",
+                "1,100",
+                "13"
+              ],
+              [
+                "Java Republic (proposed merger partner)",
+                "140",
+                "4"
+              ],
+              [
+                "Independent / other chains",
+                "-",
+                "36"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 2: BrewLink loyalty-app pricing tiers, medium latte, 2024",
+            "rows": [
+              [
+                "Customer group",
+                "Price"
+              ],
+              [
+                "Full-price (no app)",
+                "£3.65"
+              ],
+              [
+                "App user, standard tier",
+                "£3.25"
+              ],
+              [
+                "App user, student tier",
+                "£2.92"
+              ],
+              [
+                "App user, 10th-drink-free reward",
+                "effectively £3.29 average"
+              ]
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "heading": "Extract B: A merger to go global",
+            "lines": 1,
+            "text": "In early 2024, BrewLink announced a proposed merger with Java Republic, a coffee chain operating 140 stores across six European countries. BrewLink's directors argued the deal would let the combined group expand internationally far more quickly than opening new stores from scratch, while also creating opportunities to cut costs by combining the two firms' coffee bean purchasing and roasting operations.\n\nIf approved, the merged group's UK market share (including Java Republic's small existing UK footprint) would rise to around 38%, prompting some industry commentators to question whether the Competition and Markets Authority (CMA) might investigate the deal on competition grounds."
+          },
+          {
+            "heading": "Extract C: Baristas and the National Living Wage",
+            "lines": 1,
+            "text": "Most BrewLink baristas are paid at or close to the National Living Wage, which rose from £10.42 to £11.44 an hour between 2023 and 2024. BrewLink has said it will absorb the increased wage bill through efficiency savings rather than raising prices, but some franchisees have warned that further wage rises could force them to cut staff hours or automate more of the ordering process, for example through self-service kiosks."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "levels",
+        "levels": [
+          {
+            "level": 3,
+            "range": "11–15",
+            "bullets": [
+              "Well organised, develops a range of relevant issues on concentration and consumer welfare",
+              "Sound understanding of relevant terminology/concepts, few errors",
+              "Good application to Figure 1 and the wider coffee shop market",
+              "Well-focused analysis with clear, logical reasoning",
+              "Supported evaluation, some in a final judgement"
+            ]
+          },
+          {
+            "level": 2,
+            "range": "6–10",
+            "bullets": [
+              "Focuses on relevant issues, satisfactory understanding with some weaknesses",
+              "Reasonable application, some use of data",
+              "Some reasonable evaluation, not always fully developed"
+            ]
+          },
+          {
+            "level": 1,
+            "range": "1–5",
+            "bullets": [
+              "One or more relevant issues identified",
+              "Limited understanding, errors likely",
+              "Very limited application and/or evaluation"
+            ]
+          }
+        ],
+        "indicative": [
+          "Post-merger, the top three chains' combined market share rises — concentration increases, moving the market closer to an oligopoly.",
+          "Possible consumer harm: higher prices, less choice, weaker incentive to innovate if rivalry falls.",
+          "Possible consumer benefit: economies of scale passed on as lower prices; wider store network improves convenience/choice of location.",
+          "Independent cafes (36% of the market) provide a competitive fringe that may limit the big chains' pricing power regardless of the merger.",
+          "Role of the CMA in blocking or attaching conditions (e.g. requiring store disposals) to protect competition.",
+          "A supported overall judgement on the net effect on consumer welfare."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 1|Section C · 25 marks": {
+      "extracts": {
+        "title": "Section C — essay choice stimulus",
+        "passages": [
+          {
+            "heading": null,
+            "lines": 0,
+            "text": "Following several years of consolidation among UK high-street coffee chains, including the proposed BrewLink-Java Republic merger, some commentators have argued that the government should intervene more actively to preserve competition in retail markets, while others argue that mergers of this kind are generally beneficial and that intervention risks doing more harm than good."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "levels",
+        "levels": [
+          {
+            "level": 5,
+            "range": "21–25",
+            "bullets": [
+              "Sound understanding, few if any errors",
+              "Good application, good use of data/context",
+              "Well-focused analysis with clear, logical reasoning",
+              "Supported evaluation throughout and in a final conclusion"
+            ]
+          },
+          {
+            "level": 4,
+            "range": "16–20",
+            "bullets": [
+              "Sound understanding, few if any errors",
+              "Good application, good use of data",
+              "Well-focused analysis with clear reasoning",
+              "Some reasonable, supported evaluation"
+            ]
+          },
+          {
+            "level": 3,
+            "range": "11–15",
+            "bullets": [
+              "Satisfactory understanding with some weaknesses",
+              "Reasonable application, some use of data",
+              "Reasonable analysis, not always fully developed",
+              "Evaluation attempted but fairly superficial"
+            ]
+          },
+          {
+            "level": 2,
+            "range": "6–10",
+            "bullets": [
+              "Some understanding, errors likely",
+              "Limited application and/or data use",
+              "Analysis lacking focus",
+              "Evaluation weak and unsupported"
+            ]
+          },
+          {
+            "level": 1,
+            "range": "1–5",
+            "bullets": [
+              "Little relevant understanding",
+              "Analysis, at best, very weak",
+              "Evaluation, if attempted, weak and unsupported"
+            ]
+          }
+        ],
+        "indicative": [
+          "Mergers can create economies of scale and allow UK firms to compete more effectively internationally.",
+          "Increased concentration risks higher prices, tacit collusion, and reduced non-price competition/innovation.",
+          "Government failure risk: intervention (blocking mergers, imposing remedies) can be costly, slow, and may misjudge the true competitive effect.",
+          "Role of the CMA in weighing consumer benefit against competition harm on a case-by-case basis, rather than blanket intervention.",
+          "Contestability/presence of a competitive fringe (independents) can limit the need for intervention even in concentrated markets.",
+          "A supported overall judgement on whether government intervention should be more active."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 2|5 marks": {
+      "extracts": {
+        "title": "Context — the UK economy, growth, trade and the pound, 2019–2024",
+        "figures": [
+          {
+            "caption": "Figure 1: UK real GDP growth and unemployment rate, 2019–2024",
+            "rows": [
+              [
+                "Year",
+                "Real GDP growth (%)",
+                "Unemployment rate (%)"
+              ],
+              [
+                "2019",
+                "1.6",
+                "3.8"
+              ],
+              [
+                "2020",
+                "-10.4",
+                "4.6"
+              ],
+              [
+                "2021",
+                "8.7",
+                "4.5"
+              ],
+              [
+                "2022",
+                "4.1",
+                "3.7"
+              ],
+              [
+                "2023",
+                "0.3",
+                "4.0"
+              ],
+              [
+                "2024",
+                "0.6",
+                "4.3"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 2: Sterling/US dollar exchange rate and the UK trade balance in goods, 2019–2024",
+            "rows": [
+              [
+                "Year",
+                "£/$ exchange rate",
+                "Trade balance in goods (£bn)"
+              ],
+              [
+                "2019",
+                "1.28",
+                "-135"
+              ],
+              [
+                "2020",
+                "1.28",
+                "-118"
+              ],
+              [
+                "2021",
+                "1.38",
+                "-153"
+              ],
+              [
+                "2022",
+                "1.24",
+                "-238"
+              ],
+              [
+                "2023",
+                "1.24",
+                "-196"
+              ],
+              [
+                "2024",
+                "1.27",
+                "-188"
+              ]
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "heading": "Extract B: A jobs-rich but growth-poor recovery",
+            "lines": 1,
+            "text": "The UK economy has grown only slowly since 2022, yet the unemployment rate has remained close to historic lows for most of the period. Some economists point to a rise in economic inactivity — people neither working nor looking for work, often due to long-term sickness — as evidence that the labour market is tighter than the low unemployment rate alone suggests, since employers report continued difficulty filling vacancies in sectors such as healthcare, hospitality and construction."
+          },
+          {
+            "heading": "Extract C: Sterling, trade and the cost of imports",
+            "lines": 1,
+            "text": "Sterling fell sharply against the US dollar in 2022, partly reflecting the UK's large and widening trade deficit and higher relative energy costs following disruption to European gas supplies. A weaker pound raised the cost of imported goods, including fuel and food, adding to inflationary pressure at a time when the Bank of England was already raising interest rates to bring inflation back towards its 2% target."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "points",
+        "bands": [
+          {
+            "label": "5 marks",
+            "desc": "Clear identification of a relevant cause AND a well-developed explanation with accurate reference to Figure 1's data."
+          },
+          {
+            "label": "3–4 marks",
+            "desc": "Relevant cause identified with a reasonably developed explanation and some data reference."
+          },
+          {
+            "label": "1–2 marks",
+            "desc": "Cause identified but with little explanation or data reference."
+          }
+        ],
+        "indicative": [
+          "Rising economic inactivity means fewer people are counted as unemployed (not working AND actively seeking work), even though the labour market may still be tight.",
+          "Labour hoarding: firms retained staff through the weak-growth period anticipating future demand, rather than making redundancies.",
+          "Growth of lower-productivity/part-time roles can raise employment without raising output much."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 2|1 mark": {
+      "extracts": {
+        "title": "Context 1 — UK growth, unemployment and the exchange rate",
+        "figures": [
+          {
+            "caption": "Figure 1: UK real GDP growth and unemployment rate, 2022–2024",
+            "rows": [
+              [
+                "Year",
+                "Real GDP growth (%)",
+                "Unemployment rate (%)"
+              ],
+              [
+                "2022",
+                "4.8",
+                "3.7"
+              ],
+              [
+                "2023",
+                "0.3",
+                "4.0"
+              ],
+              [
+                "2024",
+                "0.6",
+                "4.3"
+              ]
+            ]
+          }
+        ],
+        "passages": []
+      },
+      "markScheme": {
+        "type": "points",
+        "bands": [
+          {
+            "label": "1 mark",
+            "desc": "Correct answer (0.6 percentage points)."
+          },
+          {
+            "label": "0 marks",
+            "desc": "Incorrect answer, OR correct method but wrong final figure, OR answer expressed as a percentage change rather than a percentage point change."
+          }
+        ],
+        "indicative": [
+          "Calculation: 4.3 − 3.7 = 0.6 percentage points."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 2|4 marks": {
+      "extracts": {
+        "title": "Context 2 — Sterling and the UK's trade position",
+        "figures": [
+          {
+            "caption": "Figure 2: UK trade balance in goods and sterling/US dollar exchange rate, 2019–2022",
+            "rows": [
+              [
+                "Year",
+                "Trade balance in goods (£bn)",
+                "£/$ exchange rate"
+              ],
+              [
+                "2019",
+                "-135",
+                "1.38"
+              ],
+              [
+                "2020",
+                "-155",
+                "1.28"
+              ],
+              [
+                "2021",
+                "-188",
+                "1.35"
+              ],
+              [
+                "2022",
+                "-238",
+                "1.24"
+              ]
+            ]
+          }
+        ],
+        "passages": []
+      },
+      "markScheme": {
+        "type": "points",
+        "bands": [
+          {
+            "label": "4 marks",
+            "desc": "Clear identification of relevant evidence from Figure 2 AND a clear explanation of why a widening trade deficit causes depreciation."
+          },
+          {
+            "label": "3 marks",
+            "desc": "Relevant evidence identified with explanation that is only partially developed."
+          },
+          {
+            "label": "2 marks",
+            "desc": "Some relevant evidence identified with limited explanation, OR full explanation with no data quoted."
+          },
+          {
+            "label": "1 mark",
+            "desc": "Evidence identified that does not clearly support the claim, with no explanation."
+          }
+        ],
+        "indicative": [
+          "Trade deficit widened from -£135bn (2019) to -£238bn (2022), alongside sterling falling from £1.38 to £1.24 against the dollar.",
+          "A wider deficit means more pounds are supplied (sold) to buy the foreign currency needed to pay for imports.",
+          "An increase in the supply of pounds relative to demand for pounds lowers its price — the exchange rate — causing depreciation."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 2|8 marks": {
+      "extracts": {
+        "title": "Context — the UK economy, growth, trade and the pound, 2019–2024",
+        "figures": [
+          {
+            "caption": "Figure 1: UK real GDP growth and unemployment rate, 2019–2024",
+            "rows": [
+              [
+                "Year",
+                "Real GDP growth (%)",
+                "Unemployment rate (%)"
+              ],
+              [
+                "2019",
+                "1.6",
+                "3.8"
+              ],
+              [
+                "2020",
+                "-10.4",
+                "4.6"
+              ],
+              [
+                "2021",
+                "8.7",
+                "4.5"
+              ],
+              [
+                "2022",
+                "4.1",
+                "3.7"
+              ],
+              [
+                "2023",
+                "0.3",
+                "4.0"
+              ],
+              [
+                "2024",
+                "0.6",
+                "4.3"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 2: Sterling/US dollar exchange rate and the UK trade balance in goods, 2019–2024",
+            "rows": [
+              [
+                "Year",
+                "£/$ exchange rate",
+                "Trade balance in goods (£bn)"
+              ],
+              [
+                "2019",
+                "1.28",
+                "-135"
+              ],
+              [
+                "2020",
+                "1.28",
+                "-118"
+              ],
+              [
+                "2021",
+                "1.38",
+                "-153"
+              ],
+              [
+                "2022",
+                "1.24",
+                "-238"
+              ],
+              [
+                "2023",
+                "1.24",
+                "-196"
+              ],
+              [
+                "2024",
+                "1.27",
+                "-188"
+              ]
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "heading": "Extract B: A jobs-rich but growth-poor recovery",
+            "lines": 1,
+            "text": "The UK economy has grown only slowly since 2022, yet the unemployment rate has remained close to historic lows for most of the period. Some economists point to a rise in economic inactivity — people neither working nor looking for work, often due to long-term sickness — as evidence that the labour market is tighter than the low unemployment rate alone suggests, since employers report continued difficulty filling vacancies in sectors such as healthcare, hospitality and construction."
+          },
+          {
+            "heading": "Extract C: Sterling, trade and the cost of imports",
+            "lines": 1,
+            "text": "Sterling fell sharply against the US dollar in 2022, partly reflecting the UK's large and widening trade deficit and higher relative energy costs following disruption to European gas supplies. A weaker pound raised the cost of imported goods, including fuel and food, adding to inflationary pressure at a time when the Bank of England was already raising interest rates to bring inflation back towards its 2% target."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "levels",
+        "levels": [
+          {
+            "level": 3,
+            "range": "6–8",
+            "bullets": [
+              "Two distinct causes of the depreciation identified and well explained",
+              "Good use of Figure 2's data",
+              "Includes a developed evaluative comment (2 marks available)"
+            ]
+          },
+          {
+            "level": 2,
+            "range": "3–5",
+            "bullets": [
+              "One or two causes identified with reasonable explanation and some data use",
+              "Little or no evaluation"
+            ]
+          },
+          {
+            "level": 1,
+            "range": "1–2",
+            "bullets": [
+              "Cause(s) identified but not developed, little data use"
+            ]
+          }
+        ],
+        "indicative": [
+          "A widening trade deficit (Figure 2: from -£135bn in 2019 to -£238bn in 2022) increases the supply of sterling being sold to buy foreign currency/goods, depreciating the pound.",
+          "Relative interest rate differentials: if the Bank of England raises rates more slowly than the US Federal Reserve, hot money flows out of sterling assets toward higher dollar returns, depreciating the pound.",
+          "Evaluation: depends on relative speculative sentiment/confidence in the UK economy, which can move the exchange rate independently of the 'fundamentals'."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 2|10 marks": {
+      "extracts": {
+        "title": "Context — the UK economy, growth, trade and the pound, 2019–2024",
+        "figures": [
+          {
+            "caption": "Figure 1: UK real GDP growth and unemployment rate, 2019–2024",
+            "rows": [
+              [
+                "Year",
+                "Real GDP growth (%)",
+                "Unemployment rate (%)"
+              ],
+              [
+                "2019",
+                "1.6",
+                "3.8"
+              ],
+              [
+                "2020",
+                "-10.4",
+                "4.6"
+              ],
+              [
+                "2021",
+                "8.7",
+                "4.5"
+              ],
+              [
+                "2022",
+                "4.1",
+                "3.7"
+              ],
+              [
+                "2023",
+                "0.3",
+                "4.0"
+              ],
+              [
+                "2024",
+                "0.6",
+                "4.3"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 2: Sterling/US dollar exchange rate and the UK trade balance in goods, 2019–2024",
+            "rows": [
+              [
+                "Year",
+                "£/$ exchange rate",
+                "Trade balance in goods (£bn)"
+              ],
+              [
+                "2019",
+                "1.28",
+                "-135"
+              ],
+              [
+                "2020",
+                "1.28",
+                "-118"
+              ],
+              [
+                "2021",
+                "1.38",
+                "-153"
+              ],
+              [
+                "2022",
+                "1.24",
+                "-238"
+              ],
+              [
+                "2023",
+                "1.24",
+                "-196"
+              ],
+              [
+                "2024",
+                "1.27",
+                "-188"
+              ]
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "heading": "Extract B: A jobs-rich but growth-poor recovery",
+            "lines": 1,
+            "text": "The UK economy has grown only slowly since 2022, yet the unemployment rate has remained close to historic lows for most of the period. Some economists point to a rise in economic inactivity — people neither working nor looking for work, often due to long-term sickness — as evidence that the labour market is tighter than the low unemployment rate alone suggests, since employers report continued difficulty filling vacancies in sectors such as healthcare, hospitality and construction."
+          },
+          {
+            "heading": "Extract C: Sterling, trade and the cost of imports",
+            "lines": 1,
+            "text": "Sterling fell sharply against the US dollar in 2022, partly reflecting the UK's large and widening trade deficit and higher relative energy costs following disruption to European gas supplies. A weaker pound raised the cost of imported goods, including fuel and food, adding to inflationary pressure at a time when the Bank of England was already raising interest rates to bring inflation back towards its 2% target."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "levels",
+        "levels": [
+          {
+            "level": 3,
+            "range": "8–10",
+            "bullets": [
+              "Clear, accurate explanation of the impact on both export/import prices and the current account",
+              "Good application to Figure 2's data",
+              "Balanced, developed evaluation worth up to 4 marks"
+            ]
+          },
+          {
+            "level": 2,
+            "range": "4–7",
+            "bullets": [
+              "Reasonable explanation with some data use",
+              "Little or no evaluation"
+            ]
+          },
+          {
+            "level": 1,
+            "range": "1–3",
+            "bullets": [
+              "Generic assertion with little explanation or data use"
+            ]
+          }
+        ],
+        "indicative": [
+          "A weaker pound makes UK exports cheaper in foreign currency and imports more expensive in sterling terms, which should improve the trade balance if demand is sufficiently elastic (Marshall-Lerner condition).",
+          "Figure 2: despite sterling falling in 2022, the trade balance in goods worsened, not improved, suggesting demand for UK exports/imports may be relatively price inelastic in the short run (the J-curve effect).",
+          "Evaluation: effect depends on the price elasticity of demand for exports/imports, and whether the J-curve means the balance worsens before it improves; also depends on what else is happening to global demand and energy prices at the same time."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 2|12 marks": {
+      "extracts": {
+        "title": "Context — the UK economy, growth, trade and the pound, 2019–2024",
+        "figures": [
+          {
+            "caption": "Figure 1: UK real GDP growth and unemployment rate, 2019–2024",
+            "rows": [
+              [
+                "Year",
+                "Real GDP growth (%)",
+                "Unemployment rate (%)"
+              ],
+              [
+                "2019",
+                "1.6",
+                "3.8"
+              ],
+              [
+                "2020",
+                "-10.4",
+                "4.6"
+              ],
+              [
+                "2021",
+                "8.7",
+                "4.5"
+              ],
+              [
+                "2022",
+                "4.1",
+                "3.7"
+              ],
+              [
+                "2023",
+                "0.3",
+                "4.0"
+              ],
+              [
+                "2024",
+                "0.6",
+                "4.3"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 2: Sterling/US dollar exchange rate and the UK trade balance in goods, 2019–2024",
+            "rows": [
+              [
+                "Year",
+                "£/$ exchange rate",
+                "Trade balance in goods (£bn)"
+              ],
+              [
+                "2019",
+                "1.28",
+                "-135"
+              ],
+              [
+                "2020",
+                "1.28",
+                "-118"
+              ],
+              [
+                "2021",
+                "1.38",
+                "-153"
+              ],
+              [
+                "2022",
+                "1.24",
+                "-238"
+              ],
+              [
+                "2023",
+                "1.24",
+                "-196"
+              ],
+              [
+                "2024",
+                "1.27",
+                "-188"
+              ]
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "heading": "Extract B: A jobs-rich but growth-poor recovery",
+            "lines": 1,
+            "text": "The UK economy has grown only slowly since 2022, yet the unemployment rate has remained close to historic lows for most of the period. Some economists point to a rise in economic inactivity — people neither working nor looking for work, often due to long-term sickness — as evidence that the labour market is tighter than the low unemployment rate alone suggests, since employers report continued difficulty filling vacancies in sectors such as healthcare, hospitality and construction."
+          },
+          {
+            "heading": "Extract C: Sterling, trade and the cost of imports",
+            "lines": 1,
+            "text": "Sterling fell sharply against the US dollar in 2022, partly reflecting the UK's large and widening trade deficit and higher relative energy costs following disruption to European gas supplies. A weaker pound raised the cost of imported goods, including fuel and food, adding to inflationary pressure at a time when the Bank of England was already raising interest rates to bring inflation back towards its 2% target."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "levels",
+        "levels": [
+          {
+            "level": 3,
+            "range": "9–12",
+            "bullets": [
+              "Accurate AD/AS diagram, correctly labelled and referenced in the prose",
+              "Good application to the UK context/Figure 1",
+              "Balanced, developed evaluation worth up to 4 marks"
+            ]
+          },
+          {
+            "level": 2,
+            "range": "4–8",
+            "bullets": [
+              "Reasonable diagram and/or explanation with some application",
+              "Little or no evaluation"
+            ]
+          },
+          {
+            "level": 1,
+            "range": "1–3",
+            "bullets": [
+              "Generic or inaccurate diagram/explanation"
+            ]
+          }
+        ],
+        "indicative": [
+          "Diagram: higher G shifts AD to the right (AD to AD1), raising real output and the price level, assuming spare capacity exists.",
+          "The multiplier effect: the initial rise in G leads to a larger final rise in AD via successive rounds of induced consumption spending.",
+          "Evaluation: effect on growth depends on how much spare capacity exists (Figure 1: negative growth in 2020 suggests more spare capacity than in a year of strong growth like 2021); crowding out risk if higher government borrowing raises interest rates and reduces private investment."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 2|15 marks": {
+      "extracts": {
+        "title": "Context — the UK economy, growth, trade and the pound, 2019–2024",
+        "figures": [
+          {
+            "caption": "Figure 1: UK real GDP growth and unemployment rate, 2019–2024",
+            "rows": [
+              [
+                "Year",
+                "Real GDP growth (%)",
+                "Unemployment rate (%)"
+              ],
+              [
+                "2019",
+                "1.6",
+                "3.8"
+              ],
+              [
+                "2020",
+                "-10.4",
+                "4.6"
+              ],
+              [
+                "2021",
+                "8.7",
+                "4.5"
+              ],
+              [
+                "2022",
+                "4.1",
+                "3.7"
+              ],
+              [
+                "2023",
+                "0.3",
+                "4.0"
+              ],
+              [
+                "2024",
+                "0.6",
+                "4.3"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 2: Sterling/US dollar exchange rate and the UK trade balance in goods, 2019–2024",
+            "rows": [
+              [
+                "Year",
+                "£/$ exchange rate",
+                "Trade balance in goods (£bn)"
+              ],
+              [
+                "2019",
+                "1.28",
+                "-135"
+              ],
+              [
+                "2020",
+                "1.28",
+                "-118"
+              ],
+              [
+                "2021",
+                "1.38",
+                "-153"
+              ],
+              [
+                "2022",
+                "1.24",
+                "-238"
+              ],
+              [
+                "2023",
+                "1.24",
+                "-196"
+              ],
+              [
+                "2024",
+                "1.27",
+                "-188"
+              ]
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "heading": "Extract B: A jobs-rich but growth-poor recovery",
+            "lines": 1,
+            "text": "The UK economy has grown only slowly since 2022, yet the unemployment rate has remained close to historic lows for most of the period. Some economists point to a rise in economic inactivity — people neither working nor looking for work, often due to long-term sickness — as evidence that the labour market is tighter than the low unemployment rate alone suggests, since employers report continued difficulty filling vacancies in sectors such as healthcare, hospitality and construction."
+          },
+          {
+            "heading": "Extract C: Sterling, trade and the cost of imports",
+            "lines": 1,
+            "text": "Sterling fell sharply against the US dollar in 2022, partly reflecting the UK's large and widening trade deficit and higher relative energy costs following disruption to European gas supplies. A weaker pound raised the cost of imported goods, including fuel and food, adding to inflationary pressure at a time when the Bank of England was already raising interest rates to bring inflation back towards its 2% target."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "levels",
+        "levels": [
+          {
+            "level": 3,
+            "range": "11–15",
+            "bullets": [
+              "Well organised, develops a range of relevant supply-side policies",
+              "Sound understanding of terminology/concepts, few errors",
+              "Good application to the UK labour market context/Extract B",
+              "Well-focused analysis with clear, logical reasoning",
+              "Supported evaluation, some in a final judgement"
+            ]
+          },
+          {
+            "level": 2,
+            "range": "6–10",
+            "bullets": [
+              "Focuses on relevant issues, satisfactory understanding with some weaknesses",
+              "Reasonable application",
+              "Some reasonable evaluation, not always fully developed"
+            ]
+          },
+          {
+            "level": 1,
+            "range": "1–5",
+            "bullets": [
+              "One or more relevant issues identified",
+              "Limited understanding, errors likely",
+              "Very limited application and/or evaluation"
+            ]
+          }
+        ],
+        "indicative": [
+          "Definition: structural unemployment arises from a mismatch between workers' skills/location and available jobs, e.g. following the decline of an industry.",
+          "Retraining schemes/apprenticeships address the occupational mismatch directly, improving workers' skills to match vacancies (relevant given Extract B's healthcare/construction shortages).",
+          "Relocation subsidies or improved transport infrastructure can address geographical mismatch.",
+          "Time lag: supply-side policies take years to show results, unlike demand-side policy, which is a significant limitation given how quickly structural unemployment can emerge.",
+          "Extract B's evidence of rising economic inactivity due to long-term sickness suggests policies addressing health/incapacity may be as important as skills-focused retraining.",
+          "A supported overall judgement on the extent to which supply-side policy alone can solve structural unemployment."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 2|Section C · 25 marks": {
+      "extracts": {
+        "title": "Section C — essay choice stimulus",
+        "passages": [
+          {
+            "heading": null,
+            "lines": 0,
+            "text": "With UK government debt near 100% of GDP and economic growth remaining weak through the early 2020s, economists have debated whether fiscal policy (government spending and taxation) or monetary policy (interest rates set by the Bank of England) is the more effective tool for achieving the government's macroeconomic objectives of growth, low inflation and low unemployment."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "levels",
+        "levels": [
+          {
+            "level": 5,
+            "range": "21–25",
+            "bullets": [
+              "Sound understanding, few if any errors",
+              "Good application, good use of data/context",
+              "Well-focused analysis with clear, logical reasoning",
+              "Supported evaluation throughout and in a final conclusion"
+            ]
+          },
+          {
+            "level": 4,
+            "range": "16–20",
+            "bullets": [
+              "Sound understanding, few if any errors",
+              "Good application, good use of data",
+              "Well-focused analysis with clear reasoning",
+              "Some reasonable, supported evaluation"
+            ]
+          },
+          {
+            "level": 3,
+            "range": "11–15",
+            "bullets": [
+              "Satisfactory understanding with some weaknesses",
+              "Reasonable application, some use of data",
+              "Reasonable analysis, not always fully developed",
+              "Evaluation attempted but fairly superficial"
+            ]
+          },
+          {
+            "level": 2,
+            "range": "6–10",
+            "bullets": [
+              "Some understanding, errors likely",
+              "Limited application and/or data use",
+              "Analysis lacking focus",
+              "Evaluation weak and unsupported"
+            ]
+          },
+          {
+            "level": 1,
+            "range": "1–5",
+            "bullets": [
+              "Little relevant understanding",
+              "Analysis, at best, very weak",
+              "Evaluation, if attempted, weak and unsupported"
+            ]
+          }
+        ],
+        "indicative": [
+          "Monetary policy: faster to implement, operationally independent of political cycles (Bank of England), but the transmission mechanism (interest rates to spending) can be slow and its effect on inflation vs growth is imprecise.",
+          "Fiscal policy: can be precisely targeted (specific sectors/regions), has a multiplier effect, but is subject to political decision-making lags and can worsen an already high debt-to-GDP ratio (~100%).",
+          "At the zero lower bound or when rates are already high, monetary policy has less room to stimulate demand further, strengthening the case for fiscal policy.",
+          "High existing government debt raises the cost of further fiscal expansion (higher debt-servicing costs; risk of a debt spiral) constraining fiscal choices.",
+          "In practice, policies are often used together (policy mix) rather than as substitutes.",
+          "A supported overall judgement on which policy is more effective in the current UK context."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 3|5 marks": {
+      "extracts": {
+        "title": "Investigation — The UK transition to electric vehicles",
+        "figures": [
+          {
+            "caption": "Figure 1: Battery electric vehicles (BEVs) as a share of new UK car registrations, 2018–2024",
+            "rows": [
+              [
+                "Year",
+                "BEV share of new registrations (%)"
+              ],
+              [
+                "2018",
+                "0.7"
+              ],
+              [
+                "2020",
+                "6.6"
+              ],
+              [
+                "2022",
+                "16.6"
+              ],
+              [
+                "2024",
+                "19.6"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 2: Average purchase price and estimated annual running cost, petrol vs electric car, 2024",
+            "rows": [
+              [
+                "Measure",
+                "Petrol car",
+                "Electric car"
+              ],
+              [
+                "Average purchase price (£)",
+                "28,500",
+                "34,000"
+              ],
+              [
+                "Estimated annual running cost (£)",
+                "1,450",
+                "820"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 3: UK government spending on EV purchase grants and public charge-point funding, £m, 2020–2024",
+            "rows": [
+              [
+                "Year",
+                "Purchase grants (£m)",
+                "Charge-point funding (£m)"
+              ],
+              [
+                "2020",
+                "180",
+                "55"
+              ],
+              [
+                "2022",
+                "95",
+                "90"
+              ],
+              [
+                "2024",
+                "0",
+                "140"
+              ]
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "heading": "Extract A: A fast-growing but still-uneven market",
+            "lines": 1,
+            "text": "Electric vehicles have moved from a niche product to a mainstream option in the UK new car market over the past six years, driven by falling battery costs, a wider range of models, and government support including purchase grants (withdrawn for cars in 2022 but retained for some vans) and funding for public charge-points. However, uptake has been uneven: EVs make up a much larger share of new company car registrations, driven by favourable tax treatment, than of private consumer purchases, where high upfront prices remain a significant barrier for many households."
+          },
+          {
+            "heading": "Extract B: The charging infrastructure gap",
+            "lines": 1,
+            "text": "Access to home charging is strongly linked to housing type: households with a private driveway can install a home charge-point relatively cheaply, while those in flats or terraced housing without off-street parking rely on public charge-points, which are more expensive per unit of electricity and unevenly distributed, with significantly higher provision in London and the South East than in other UK regions. Industry groups argue that reliable, affordable public charging is a public good in the sense that a comprehensive national network benefits all EV drivers collectively, but individual private charge-point operators have limited incentive to build in less profitable rural or lower-income areas, creating a case for continued government involvement."
+          },
+          {
+            "heading": "Extract C: Batteries, lithium and the global supply chain",
+            "lines": 1,
+            "text": "Almost all EV batteries rely on lithium, cobalt and nickel, the supply of which is geographically concentrated and processed mainly outside the UK, notably in China. A new UK battery gigafactory, announced in 2023, is expected to create several thousand direct manufacturing jobs and considerably more in the wider supply chain, but industry analysts note the project's viability depends heavily on global lithium prices and the exchange rate, since most raw material inputs must be imported and paid for in US dollars."
+          },
+          {
+            "heading": "Extract D: Subsidies, market failure and government failure",
+            "lines": 1,
+            "text": "Supporters of continued EV subsidy argue that petrol and diesel cars generate negative externalities — air pollution and carbon emissions — that their market price does not reflect, meaning the free market would under-price petrol cars and over-price the switch to EVs relative to the socially optimal outcome, justifying a subsidy to correct this market failure. Critics respond that the government has struggled to judge the right level and duration of subsidy: purchase grants were withdrawn in 2022 despite EV prices remaining well above petrol equivalents (Figure 2), which some argue slowed uptake precisely among the price-sensitive private buyers subsidy support was most needed for, a possible case of government failure through poor policy timing."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "levels",
+        "levels": [
+          {
+            "level": 3,
+            "range": "8–10",
+            "bullets": [
+              "Well organised, includes at least two relevant, well-developed points",
+              "Makes effective use of the numerical/statistical data across more than one figure",
+              "Shows some appreciation of the limitations of the data",
+              "Includes a supported final comment on the question asked"
+            ]
+          },
+          {
+            "level": 2,
+            "range": "4–7",
+            "bullets": [
+              "Fairly well organised, includes at least one relevant, fairly well-developed point",
+              "Some satisfactory use of the data",
+              "May show some appreciation of the limitations of the data"
+            ]
+          },
+          {
+            "level": 1,
+            "range": "1–3",
+            "bullets": [
+              "Very brief and/or lacks coherence",
+              "Very limited or poor use of the data",
+              "Doesn't show appreciation of the limitations of the data"
+            ]
+          }
+        ],
+        "indicative": [
+          "BEV share of new registrations rose from 0.7% (2018) to 19.6% (2024), a very rapid increase from a low base.",
+          "Growth has clearly slowed in percentage-point terms between 2022 (16.6%) and 2024 (19.6%) compared with 2020–2022 (6.6% to 16.6%), despite purchase grants being withdrawn in 2022 — this could suggest either grants had limited effect, or that withdrawal genuinely slowed the rate of adoption.",
+          "Limitation: the data does not distinguish company car registrations (where uptake is much higher) from private consumer registrations, which Extract A says lag well behind.",
+          "Limitation: a single national percentage masks large regional variation implied by Extract B's charging infrastructure gap."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 3|8 marks": {
+      "extracts": {
+        "title": "Investigation — The UK transition to electric vehicles",
+        "figures": [
+          {
+            "caption": "Figure 1: Battery electric vehicles (BEVs) as a share of new UK car registrations, 2018–2024",
+            "rows": [
+              [
+                "Year",
+                "BEV share of new registrations (%)"
+              ],
+              [
+                "2018",
+                "0.7"
+              ],
+              [
+                "2020",
+                "6.6"
+              ],
+              [
+                "2022",
+                "16.6"
+              ],
+              [
+                "2024",
+                "19.6"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 2: Average purchase price and estimated annual running cost, petrol vs electric car, 2024",
+            "rows": [
+              [
+                "Measure",
+                "Petrol car",
+                "Electric car"
+              ],
+              [
+                "Average purchase price (£)",
+                "28,500",
+                "34,000"
+              ],
+              [
+                "Estimated annual running cost (£)",
+                "1,450",
+                "820"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 3: UK government spending on EV purchase grants and public charge-point funding, £m, 2020–2024",
+            "rows": [
+              [
+                "Year",
+                "Purchase grants (£m)",
+                "Charge-point funding (£m)"
+              ],
+              [
+                "2020",
+                "180",
+                "55"
+              ],
+              [
+                "2022",
+                "95",
+                "90"
+              ],
+              [
+                "2024",
+                "0",
+                "140"
+              ]
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "heading": "Extract A: A fast-growing but still-uneven market",
+            "lines": 1,
+            "text": "Electric vehicles have moved from a niche product to a mainstream option in the UK new car market over the past six years, driven by falling battery costs, a wider range of models, and government support including purchase grants (withdrawn for cars in 2022 but retained for some vans) and funding for public charge-points. However, uptake has been uneven: EVs make up a much larger share of new company car registrations, driven by favourable tax treatment, than of private consumer purchases, where high upfront prices remain a significant barrier for many households."
+          },
+          {
+            "heading": "Extract B: The charging infrastructure gap",
+            "lines": 1,
+            "text": "Access to home charging is strongly linked to housing type: households with a private driveway can install a home charge-point relatively cheaply, while those in flats or terraced housing without off-street parking rely on public charge-points, which are more expensive per unit of electricity and unevenly distributed, with significantly higher provision in London and the South East than in other UK regions. Industry groups argue that reliable, affordable public charging is a public good in the sense that a comprehensive national network benefits all EV drivers collectively, but individual private charge-point operators have limited incentive to build in less profitable rural or lower-income areas, creating a case for continued government involvement."
+          },
+          {
+            "heading": "Extract C: Batteries, lithium and the global supply chain",
+            "lines": 1,
+            "text": "Almost all EV batteries rely on lithium, cobalt and nickel, the supply of which is geographically concentrated and processed mainly outside the UK, notably in China. A new UK battery gigafactory, announced in 2023, is expected to create several thousand direct manufacturing jobs and considerably more in the wider supply chain, but industry analysts note the project's viability depends heavily on global lithium prices and the exchange rate, since most raw material inputs must be imported and paid for in US dollars."
+          },
+          {
+            "heading": "Extract D: Subsidies, market failure and government failure",
+            "lines": 1,
+            "text": "Supporters of continued EV subsidy argue that petrol and diesel cars generate negative externalities — air pollution and carbon emissions — that their market price does not reflect, meaning the free market would under-price petrol cars and over-price the switch to EVs relative to the socially optimal outcome, justifying a subsidy to correct this market failure. Critics respond that the government has struggled to judge the right level and duration of subsidy: purchase grants were withdrawn in 2022 despite EV prices remaining well above petrol equivalents (Figure 2), which some argue slowed uptake precisely among the price-sensitive private buyers subsidy support was most needed for, a possible case of government failure through poor policy timing."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "levels",
+        "levels": [
+          {
+            "level": 3,
+            "range": "6–8",
+            "bullets": [
+              "Well organised, develops a relevant issue in depth using the concept of market failure/public goods",
+              "Sound understanding of relevant terminology and concepts",
+              "Good application to Extract B/Figure 3",
+              "Includes a developed evaluative comment (2 marks available)"
+            ]
+          },
+          {
+            "level": 2,
+            "range": "3–5",
+            "bullets": [
+              "Identifies a relevant issue with reasonable explanation and some application",
+              "Little or no evaluation"
+            ]
+          },
+          {
+            "level": 1,
+            "range": "1–2",
+            "bullets": [
+              "Issue identified but not developed, little application"
+            ]
+          }
+        ],
+        "indicative": [
+          "Public charge-point provision has characteristics of a public good/has positive externalities: a comprehensive, reliable network benefits all EV drivers, including future adopters, not just the individual using a given charge-point.",
+          "Private charge-point operators under-provide in less profitable rural/lower-income areas relative to the socially optimal level, since they cannot capture the wider social benefit — a market failure.",
+          "Figure 3 shows government charge-point funding rising even as purchase grants were withdrawn (£55m to £140m, 2020–2024), consistent with continued intervention being judged necessary specifically for infrastructure rather than purchase price.",
+          "Evaluation: subsidy risks being poorly targeted (funding urban areas that would attract private investment anyway) or set at the wrong level; opportunity cost of public funds versus other government priorities."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 3|12 marks": {
+      "extracts": {
+        "title": "Investigation — The UK transition to electric vehicles",
+        "figures": [
+          {
+            "caption": "Figure 1: Battery electric vehicles (BEVs) as a share of new UK car registrations, 2018–2024",
+            "rows": [
+              [
+                "Year",
+                "BEV share of new registrations (%)"
+              ],
+              [
+                "2018",
+                "0.7"
+              ],
+              [
+                "2020",
+                "6.6"
+              ],
+              [
+                "2022",
+                "16.6"
+              ],
+              [
+                "2024",
+                "19.6"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 2: Average purchase price and estimated annual running cost, petrol vs electric car, 2024",
+            "rows": [
+              [
+                "Measure",
+                "Petrol car",
+                "Electric car"
+              ],
+              [
+                "Average purchase price (£)",
+                "28,500",
+                "34,000"
+              ],
+              [
+                "Estimated annual running cost (£)",
+                "1,450",
+                "820"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 3: UK government spending on EV purchase grants and public charge-point funding, £m, 2020–2024",
+            "rows": [
+              [
+                "Year",
+                "Purchase grants (£m)",
+                "Charge-point funding (£m)"
+              ],
+              [
+                "2020",
+                "180",
+                "55"
+              ],
+              [
+                "2022",
+                "95",
+                "90"
+              ],
+              [
+                "2024",
+                "0",
+                "140"
+              ]
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "heading": "Extract A: A fast-growing but still-uneven market",
+            "lines": 1,
+            "text": "Electric vehicles have moved from a niche product to a mainstream option in the UK new car market over the past six years, driven by falling battery costs, a wider range of models, and government support including purchase grants (withdrawn for cars in 2022 but retained for some vans) and funding for public charge-points. However, uptake has been uneven: EVs make up a much larger share of new company car registrations, driven by favourable tax treatment, than of private consumer purchases, where high upfront prices remain a significant barrier for many households."
+          },
+          {
+            "heading": "Extract B: The charging infrastructure gap",
+            "lines": 1,
+            "text": "Access to home charging is strongly linked to housing type: households with a private driveway can install a home charge-point relatively cheaply, while those in flats or terraced housing without off-street parking rely on public charge-points, which are more expensive per unit of electricity and unevenly distributed, with significantly higher provision in London and the South East than in other UK regions. Industry groups argue that reliable, affordable public charging is a public good in the sense that a comprehensive national network benefits all EV drivers collectively, but individual private charge-point operators have limited incentive to build in less profitable rural or lower-income areas, creating a case for continued government involvement."
+          },
+          {
+            "heading": "Extract C: Batteries, lithium and the global supply chain",
+            "lines": 1,
+            "text": "Almost all EV batteries rely on lithium, cobalt and nickel, the supply of which is geographically concentrated and processed mainly outside the UK, notably in China. A new UK battery gigafactory, announced in 2023, is expected to create several thousand direct manufacturing jobs and considerably more in the wider supply chain, but industry analysts note the project's viability depends heavily on global lithium prices and the exchange rate, since most raw material inputs must be imported and paid for in US dollars."
+          },
+          {
+            "heading": "Extract D: Subsidies, market failure and government failure",
+            "lines": 1,
+            "text": "Supporters of continued EV subsidy argue that petrol and diesel cars generate negative externalities — air pollution and carbon emissions — that their market price does not reflect, meaning the free market would under-price petrol cars and over-price the switch to EVs relative to the socially optimal outcome, justifying a subsidy to correct this market failure. Critics respond that the government has struggled to judge the right level and duration of subsidy: purchase grants were withdrawn in 2022 despite EV prices remaining well above petrol equivalents (Figure 2), which some argue slowed uptake precisely among the price-sensitive private buyers subsidy support was most needed for, a possible case of government failure through poor policy timing."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "levels",
+        "levels": [
+          {
+            "level": 3,
+            "range": "9–12",
+            "bullets": [
+              "Well organised, develops a range of relevant issues on the market for petrol cars",
+              "Sound understanding of terminology/concepts, few errors",
+              "Good application to Figure 1/Figure 2 and the extracts",
+              "Well-focused analysis with clear, logical reasoning",
+              "Balanced, developed evaluation worth up to 4 marks"
+            ]
+          },
+          {
+            "level": 2,
+            "range": "4–8",
+            "bullets": [
+              "Focuses on relevant issues, satisfactory understanding with some weaknesses",
+              "Reasonable application, some use of data",
+              "Some reasonable evaluation, not always fully developed"
+            ]
+          },
+          {
+            "level": 1,
+            "range": "1–3",
+            "bullets": [
+              "One or more relevant issues identified",
+              "Limited understanding, errors likely",
+              "Very limited application and/or evaluation"
+            ]
+          }
+        ],
+        "indicative": [
+          "EVs and petrol cars are substitutes, so rapid EV adoption (Figure 1) represents a fall in demand for petrol cars, shifting the demand curve for petrol cars left, reducing their equilibrium price and quantity.",
+          "Fewer petrol car sales reduce demand for complementary goods/services (petrol/fuel retail, engine servicing), with knock-on effects for employment in those sectors.",
+          "Second-hand petrol car prices could fall as resale value expectations weaken, a further negative wealth effect for existing owners.",
+          "Evaluation: effect depends on the speed of adoption — Figure 1 shows deceleration in growth after 2022, suggesting the transition and its impact on the petrol car market may be slower than a straight-line extrapolation would imply; also depends on policies such as the UK's phase-out date for new petrol/diesel car sales, which affects expectations independently of current market share.",
+          "A supported overall judgement on how significant this impact is likely to be in the short vs long run."
+        ]
+      }
+    },
+    "EDEXCEL|Paper 3|Section B · 25 marks": {
+      "extracts": {
+        "title": "Investigation — The UK transition to electric vehicles (continued)",
+        "figures": [
+          {
+            "caption": "Figure 1: Battery electric vehicles (BEVs) as a share of new UK car registrations, 2018–2024",
+            "rows": [
+              [
+                "Year",
+                "BEV share of new registrations (%)"
+              ],
+              [
+                "2018",
+                "0.7"
+              ],
+              [
+                "2020",
+                "6.6"
+              ],
+              [
+                "2022",
+                "16.6"
+              ],
+              [
+                "2024",
+                "19.6"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 2: Average purchase price and estimated annual running cost, petrol vs electric car, 2024",
+            "rows": [
+              [
+                "Measure",
+                "Petrol car",
+                "Electric car"
+              ],
+              [
+                "Average purchase price (£)",
+                "28,500",
+                "34,000"
+              ],
+              [
+                "Estimated annual running cost (£)",
+                "1,450",
+                "820"
+              ]
+            ]
+          },
+          {
+            "caption": "Figure 3: UK government spending on EV purchase grants and public charge-point funding, £m, 2020–2024",
+            "rows": [
+              [
+                "Year",
+                "Purchase grants (£m)",
+                "Charge-point funding (£m)"
+              ],
+              [
+                "2020",
+                "180",
+                "55"
+              ],
+              [
+                "2022",
+                "95",
+                "90"
+              ],
+              [
+                "2024",
+                "0",
+                "140"
+              ]
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "heading": "Extract A: A fast-growing but still-uneven market",
+            "lines": 1,
+            "text": "Electric vehicles have moved from a niche product to a mainstream option in the UK new car market over the past six years, driven by falling battery costs, a wider range of models, and government support including purchase grants (withdrawn for cars in 2022 but retained for some vans) and funding for public charge-points. However, uptake has been uneven: EVs make up a much larger share of new company car registrations, driven by favourable tax treatment, than of private consumer purchases, where high upfront prices remain a significant barrier for many households."
+          },
+          {
+            "heading": "Extract B: The charging infrastructure gap",
+            "lines": 1,
+            "text": "Access to home charging is strongly linked to housing type: households with a private driveway can install a home charge-point relatively cheaply, while those in flats or terraced housing without off-street parking rely on public charge-points, which are more expensive per unit of electricity and unevenly distributed, with significantly higher provision in London and the South East than in other UK regions. Industry groups argue that reliable, affordable public charging is a public good in the sense that a comprehensive national network benefits all EV drivers collectively, but individual private charge-point operators have limited incentive to build in less profitable rural or lower-income areas, creating a case for continued government involvement."
+          },
+          {
+            "heading": "Extract C: Batteries, lithium and the global supply chain",
+            "lines": 1,
+            "text": "Almost all EV batteries rely on lithium, cobalt and nickel, the supply of which is geographically concentrated and processed mainly outside the UK, notably in China. A new UK battery gigafactory, announced in 2023, is expected to create several thousand direct manufacturing jobs and considerably more in the wider supply chain, but industry analysts note the project's viability depends heavily on global lithium prices and the exchange rate, since most raw material inputs must be imported and paid for in US dollars."
+          },
+          {
+            "heading": "Extract D: Subsidies, market failure and government failure",
+            "lines": 1,
+            "text": "Supporters of continued EV subsidy argue that petrol and diesel cars generate negative externalities — air pollution and carbon emissions — that their market price does not reflect, meaning the free market would under-price petrol cars and over-price the switch to EVs relative to the socially optimal outcome, justifying a subsidy to correct this market failure. Critics respond that the government has struggled to judge the right level and duration of subsidy: purchase grants were withdrawn in 2022 despite EV prices remaining well above petrol equivalents (Figure 2), which some argue slowed uptake precisely among the price-sensitive private buyers subsidy support was most needed for, a possible case of government failure through poor policy timing."
+          }
+        ]
+      },
+      "markScheme": {
+        "type": "levels",
+        "levels": [
+          {
+            "level": 5,
+            "range": "21–25",
+            "bullets": [
+              "Sound understanding, few if any errors",
+              "Good application, good use of data across the extracts",
+              "Well-focused analysis with clear, logical reasoning",
+              "Supported evaluation throughout and in a final conclusion"
+            ]
+          },
+          {
+            "level": 4,
+            "range": "16–20",
+            "bullets": [
+              "Sound understanding, few if any errors",
+              "Good application, good use of data",
+              "Well-focused analysis with clear reasoning",
+              "Some reasonable, supported evaluation"
+            ]
+          },
+          {
+            "level": 3,
+            "range": "11–15",
+            "bullets": [
+              "Satisfactory understanding with some weaknesses",
+              "Reasonable application, some use of data",
+              "Reasonable analysis, not always fully developed",
+              "Evaluation attempted but fairly superficial"
+            ]
+          },
+          {
+            "level": 2,
+            "range": "6–10",
+            "bullets": [
+              "Some understanding, errors likely",
+              "Limited application and/or data use",
+              "Analysis lacking focus",
+              "Evaluation weak and unsupported"
+            ]
+          },
+          {
+            "level": 1,
+            "range": "1–5",
+            "bullets": [
+              "Little relevant understanding",
+              "Analysis, at best, very weak",
+              "Evaluation, if attempted, weak and unsupported"
+            ]
+          }
+        ],
+        "indicative": [
+          "Market failure case for subsidy: negative externalities from petrol/diesel cars (pollution, carbon emissions) are not reflected in market price, justifying support for the lower-externality alternative (Extract D).",
+          "Charging infrastructure has public-good characteristics, creating a separate case for subsidising charge-points specifically, distinct from the case for subsidising vehicle purchase (Extract B, Figure 3).",
+          "Government failure risk: purchase grants withdrawn in 2022 despite a persistent price gap (Figure 2), arguably poor policy timing that slowed adoption among price-sensitive private buyers (Extract D).",
+          "Alternative/complementary policies: regulation (e.g. a phase-out date for new petrol/diesel sales) provides certainty regardless of price sensitivity, unlike a subsidy.",
+          "Supply-side/synoptic link: the UK battery gigafactory (Extract C) depends on global lithium prices and the exchange rate, illustrating that domestic EV policy success is partly exposed to international/macroeconomic factors outside the government's direct control.",
+          "A supported overall judgement on whether subsidy remains the most effective tool, or whether regulation/other policies should play a larger role."
+        ]
+      }
+    }
+  }
+}

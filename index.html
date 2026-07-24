@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>On-Screen Marking Simulator — BIZ-OMICS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Caveat:wght@500;600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div id="titlebar">
+  <div class="brand">BIZ-OMICS <span>MARK TRAINER</span> <span style="color:#fff;font-weight:400;opacity:.7" id="setupLabel">— On-Screen Marking Simulator</span></div>
+  <div class="sub"><span id="changeSetup">Change exam / paper / question ▾</span></div>
+</div>
+
+<div id="toolbar">
+  <div class="nrtool" id="nrTool">
+    <div class="nrmain" id="nrMain"><span class="swatch" id="nrSwatch" style="background:#b35a1f"></span><span id="nrLabel">NR</span> ▾</div>
+  </div>
+  <div id="symbolMenu">
+    <div class="symitem" data-code="tick"><span class="ic tick">✔</span> Correct</div>
+    <div class="symitem selected" data-code="cross"><span class="ic cross">✘</span> Incorrect</div>
+    <div class="symitem" data-code="q"><span class="ic q">?</span> Missing</div>
+    <div class="symitem" data-code="star"><span class="ic star">✻</span> VeryGood</div>
+    <div class="symitem" data-code="eye"><span class="ic eye">👁</span> SeenButNoMark</div>
+    <div class="symitem" data-code="bod"><span class="ic bod">BOD</span> BenefitOfDoubt</div>
+    <div class="symitem" data-code="nr"><span class="ic nr">NR</span> NotRelevant</div>
+  </div>
+
+  <div class="tsplit"></div>
+  <div class="tbtn" id="toolPen" title="Freehand annotation line">✎</div>
+  <div class="tbtn" id="toolComment" title="Add comment">💬</div>
+  <div class="tbtn" id="toolEraser" title="Eraser">⌫</div>
+  <div class="tsplit"></div>
+  <div class="tbtn" id="toolUndo" title="Undo last annotation">↺</div>
+  <div class="tbtn" id="toolClear" title="Clear all annotations on this script">🗑</div>
+  <div class="tsplit"></div>
+  <button id="caseStudyBtn" style="display:none;align-items:center;gap:7px;border:1px solid var(--gold);background:#fff8e6;color:#8a6a14;font-weight:700;font-size:12.5px;padding:6px 13px;border-radius:6px;cursor:pointer;">📋 Case Study &amp; Mark Scheme</button>
+
+  <div id="status"><span>Tool: <b id="toolStatus">Incorrect (✘)</b></span><span>Annotations: <b id="annCount">0</b></span></div>
+</div>
+
+<div id="workspace">
+  <div id="sidebar">
+    <h4>Mark Scheme</h4>
+    <div id="qboxes"></div>
+    <div id="totalbox">
+      <div class="num" id="scriptTotal">0</div>
+      <div class="lbl">This Script / <span id="scriptMax">15</span></div>
+    </div>
+    <h4 style="margin-top:16px;">Instructions</h4>
+    <div style="font-size:11.5px;line-height:1.5;color:var(--grey);">
+      Select a symbol from the <b>NR ▾</b> menu, then click on the script to stamp it. Use ✎ to draw a connecting line, 💬 to drop a comment. Enter marks per question on the left, then press <b>Next ▸</b> to submit and move on.
+    </div>
+  </div>
+
+  <div id="scriptarea">
+    <div id="helpHint">Click anywhere on the script to place your selected symbol. Try ✎ then drag for a line, or 💬 for a comment.</div>
+    <div id="multiPageNotice">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.5a6.5 6.5 0 100 13 6.5 6.5 0 000-13zM0 8a8 8 0 1116 0A8 8 0 010 8z" fill="#e0913a"/><path d="M8 4.5a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0V5.25A.75.75 0 018 4.5zm0 6a.75.75 0 100 1.5.75.75 0 000-1.5z" fill="#e0913a"/></svg>
+      <span id="multiPageText">This script continues on a second page — scroll down to read all of it before marking.</span>
+    </div>
+    <div id="pagesContainer"></div>
+  </div>
+</div>
+
+<div id="bottombar">
+  <div id="commentDock">
+    <label>General Comment</label>
+    <textarea id="generalComment" placeholder="Optional note on this script..."></textarea>
+  </div>
+
+  <div class="navgroup">
+    <button class="navarrow" id="prevBtn">◀</button>
+    <div class="scriptpill" id="scriptPill">1 / 8<span class="sub" id="scriptScoreSub">0/15</span></div>
+    <button class="navarrow ready" id="nextBtn">▶</button>
+  </div>
+
+  <div id="scriptType">Script Type: <b>Training Script</b> &nbsp;|&nbsp; Candidate: <b id="candNo">CAND-0001</b></div>
+
+  <div id="quotas">
+    <div class="quota daily">
+      <div class="qlabel"><span>Daily Quota</span><span id="dailyTxt">0 / 8</span></div>
+      <div class="track"><div class="fill" id="dailyFill" style="width:0%"></div></div>
+    </div>
+    <div class="quota">
+      <div class="qlabel"><span>Overall Quota</span><span id="overallTxt">0 / 8</span></div>
+      <div class="track"><div class="fill" id="overallFill" style="width:0%"></div></div>
+    </div>
+  </div>
+</div>
+
+<div id="caseModal">
+  <div id="caseCard">
+    <div id="caseHeader">
+      <h2 id="caseTitle">Case Study &amp; Mark Scheme</h2>
+      <button id="caseClose">✕</button>
+    </div>
+    <div id="caseTabs">
+      <div class="caseTab active" data-pane="paneExtracts">Extracts</div>
+      <div class="caseTab" data-pane="paneMarkScheme">Mark Scheme</div>
+    </div>
+    <div id="caseBody">
+      <div class="casePane active" id="paneExtracts"></div>
+      <div class="casePane" id="paneMarkScheme"></div>
+    </div>
+  </div>
+</div>
+
+<div id="examinerFeedback">
+  <div id="efCard">
+    <h2>Examiner Feedback</h2>
+    <div class="ef-sub" id="efScriptLabel">Script A</div>
+    <div id="efMarksRow">
+      <div class="ef-box yours">
+        <div class="eflabel">Your Mark</div>
+        <div class="efnum" id="efYourMark">0</div>
+      </div>
+      <div class="ef-box examiner">
+        <div class="eflabel">Examiner's Mark</div>
+        <div class="efnum"><span id="efExaminerMark">0</span> / <span id="efMax">0</span></div>
+      </div>
+    </div>
+    <div id="efDiff"></div>
+    <div id="efLevel"></div>
+    <div id="efCommentary"><span class="ef-tag">Examiner commentary</span><span id="efCommentaryText"></span></div>
+    <button id="efContinue">Continue ▶</button>
+  </div>
+</div>
+
+<div id="summary">
+  <div id="summaryCard">
+    <h2>Batch Complete</h2>
+    <div class="sub">You've marked the full allocation. Here's your standardisation summary.</div>
+    <div class="srow"><span>Scripts marked</span><b id="sumCount">8</b></div>
+    <div class="srow"><span>Total annotations placed</span><b id="sumAnn">0</b></div>
+    <div class="srow"><span>Comments added</span><b id="sumComments">0</b></div>
+    <div class="srow"><span>Average mark awarded</span><b id="sumAvg">0</b> / <span id="sumMax">15</span></div>
+    <div class="srow" id="sumAccuracyRow" style="display:none;"><span>Average gap vs examiner</span><b id="sumAccuracy">0</b> marks</div>
+    <div class="srow"><span>Time on task</span><b id="sumTime">0m 00s</b></div>
+    <button onclick="restartBatch()">Mark Another Batch</button>
+  </div>
+</div>
+
+<div id="wizard">
+  <div id="wizardCard">
+    <div class="wbrand">BIZ-OMICS Mark Trainer</div>
+    <h1>Set up your marking practice</h1>
+    <div class="wsub">Choose your exam board, paper, and question type to load the right script and mark scheme.</div>
+
+    <div class="crumbs">
+      <span id="crumb1" class="active">1 · Exam Board</span>
+      <span id="crumb2">2 · Paper</span>
+      <span id="crumb3">3 · Question Type</span>
+    </div>
+
+    <div class="wstep active" id="step1">
+      <div class="tilegrid">
+        <div class="tile" data-board="AQA"><div class="tname">AQA</div><div class="ttag">Economics</div></div>
+        <div class="tile disabled"><div class="tname">OCR</div><div class="ttag">Economics</div><div class="tbadge">Coming soon</div></div>
+        <div class="tile" data-board="EDEXCEL"><div class="tname">Edexcel</div><div class="ttag">Economics</div></div>
+      </div>
+    </div>
+
+    <div class="wstep" id="step2">
+      <div class="paperlist" id="paperList"></div>
+      <div class="wback" id="back1">◂ Back to exam board</div>
+    </div>
+
+    <div class="wstep" id="step3">
+      <div class="markergrid" id="markerGrid"></div>
+      <div class="wback" id="back2">◂ Back to paper</div>
+    </div>
+  </div>
+</div>
+
+<script src="js/state.js"></script>
+<script src="js/wizard.js"></script>
+<script src="js/toolbar.js"></script>
+<script src="js/markingEngine.js"></script>
+<script src="js/annotation.js"></script>
+<script src="js/feedback.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
